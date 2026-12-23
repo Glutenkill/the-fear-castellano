@@ -1,0 +1,546 @@
+@0
+2 Programa cargado
+3 Cambia el disco, por favor
+4 La bandeja está abierta
+5 Cambiando de disco...
+6 No hay ningún disco
+7 DISCO OK. PULSA UN BOTÓN
+1000,1002,1004,1006,1008,1010,1012,1014 Pasillo, planta 1
+1016 Sala de visitas
+1018,1020 Sala de música
+1022 Lencería
+1024 Trastero
+1026,1028 Cocina
+1030 Planta 1, al sótano
+1032,1034,1036 Comedor
+1038 Guardarropa
+1040,1042 Garaje
+1044,1046 Sótano
+1048,1050 Pasillo, sótano
+1052,1054,1056,1058,1060,1062,1064,1066,1068,1070,1072 Pasillo, planta 2
+1074 Sala de juegos
+1076,1078,1080,1082,1084,1086,1088,1090,1092,1094 Biblioteca
+1096,1098 Despacho
+1100 Sala secreta
+1102 Dormitorio B
+1104 Baño
+1106 Dormitorio A
+1108 Aseo
+1110 Desván
+1126,1128,1130,1132,1134,1136,1138,1140,1142,1144 Conducto
+1200 Sin datos
+1300 /
+1301 _
+1302 :
+1303 :
+1304 _
+2000 Pregunta 1
+2001 Pregunta 2
+2002 Pregunta 3
+2003 Pregunta 4
+2004 Pregunta 5
+2005 Pregunta 6
+2006 Pregunta 7
+2007 Pregunta 8
+2008 Pregunta 9
+2009 Pregunta 10
+2100 ¿Qué tipo de escuela aparece en «Suspiria»?
+2102 Música
+2103 Ballet
+2104 En «El ejército de las tinieblas»,
+2105 ¿a qué época viaja el protagonista?
+2106 Edad Media
+2107 Edad de Hielo
+2108 ¿Qué arma se usa en «La matanza de Texas»?
+2110 Motosierra
+2111 Cortacésped
+2112 ¿Cómo se llama el asesino de «Pesadilla en Elm Street»?
+2114 Jason
+2115 Freddy
+2116 En «Braindead», ¿qué animal transmite
+2117 la plaga zombi?
+2118 Mosca
+2119 Mono
+2120 En «La mosca», ¿cómo se llama la máquina de
+2121 teletransporte?
+2122 Telepod
+2123 Caja puzle
+2124 En «Cabeza borradora», ¿qué comida se pone a andar
+2125 en el plato?
+2126 Langosta
+2127 Pollo
+2128 ¿Cómo se llama el campamento de «Viernes 13»?
+2130 Crystal Lake
+2131 Castle Rock
+2132 ¿Cómo se llama el asesino de «Halloween»?
+2134 Boogeyman
+2135 Candyman
+2136 ¿Qué secuela de «Un hombre lobo americano en Londres»
+2137 ocurre en París?
+2138 Fantasía
+2139 Un hombre lobo americano en París
+2200 ¿Quién escribió «El resplandor»?
+2202 Stephen King
+2203 Clive Barker
+2204 ¿A qué se dedica la madre de la niña poseída
+2205 de «El exorcista»?
+2206 Policía
+2207 Actriz
+2208 ¿Cómo se llama el niño diabólico de «La profecía»?
+2210 Damien
+2211 Charlie
+2212 ¿Cómo se llama el muñeco de «Muñeco diabólico»?
+2214 Michael
+2215 Chucky
+2216 ¿Qué productora británica hizo los «Drácula»
+2217 de Christopher Lee?
+2218 Hammer
+2219 Amicus
+2220 Cuando eligen a «Carrie» reina del baile,
+2221 ¿qué le echan por encima?
+2222 Sangre de cerdo
+2223 Barro
+2224 ¿Qué animal ataca a la gente en «Cujo»?
+2226 Un perro
+2227 Un oso
+2228 ¿Qué vehículo tiene el alma del diablo
+2229 en «Christine»?
+2230 Un camión
+2231 Un coche
+2232 En «Jóvenes y brujas», ¿cuántas chicas forman
+2233 el grupo de magia negra?
+2234 Cuatro
+2235 Tres
+2236 ¿En qué ciudad ocurre «La semilla del diablo»?
+2238 Nueva York
+2239 San Francisco
+3001 Mayumi Uehara
+3002 Natsuki Kato
+3003 Mika Kaneda
+3004 Eri Nomura
+3005 Yukari Fukui
+3006 Shunsuke Matsuoka
+3007 Eihi Shiina
+3008 Hiromi Iwasaki
+3009 Ichirota Miyagawa
+3010 Makoto Inamiya
+3011 Tomomi Morita
+3012 Hatsunori Hasegawa
+3013 Mickey Curtis
+@5
+11 (EN ORDEN ALFABÉTICO)
+@563
+3 no debe extraerse
+4 no está insertada
+5 Elige los datos
+6 No hay datos
+7 Cargando... Memory Card
+8 Guardando... Memory Card
+9 ¿Sobrescribir?
+10 Elige dónde guardar
+11 Formateando... Memory Card
+12 ¿Quieres formatearla?
+13 Se ha extraído la Memory Card
+14 Los datos están dañados
+15 no tiene espacio libre
+16 Error al cargar
+17 Error al guardar
+18 no está formateada
+19 no se ha podido formatear
+20 no detectada
+21 (PS2) no debe extraerse
+22 Partida guardada
+25 Memory Card (PS2)
+28 Para guardar hacen falta
+29 al menos 59 KB libres
+31 : comprobando...
+32 se ha extraído
+41 ¿Empezar así?
+45 Datos de final:
+46 Datos del sistema:
+50 Cargar datos del sistema
+52 Guardar datos de final
+53 ¿Quieres cancelar?
+54 cargando...
+55 guardando...
+56 ¿guardar?
+57 Guardar la partida
+60 Cargar
+61 Guardar
+70 Datos de final:
+71 ¿guardarlos?
+72 ¿salir sin guardarlos?
+73 no tiene datos del juego.
+74 ¿Quieres crearlos?
+100 Sí
+101 No
+102 Aceptar
+103 Volver
+105 Seguir
+106 Parar
+1000 Ver los objetos conseguidos
+1010 Ver el resumen de la historia
+1020 Ver el mapa de la mansión
+1030 Ver los personajes
+1040 Guardar la partida
+1050 Cargar la partida
+1060 Ajustar el sonido y la vibración
+1070 Salir del menú
+@564
+1,2,3,4,5,6,7,8,9,10 Llave
+11 Partitura
+12 Placa lunar
+13 Ojo de cristal
+14 Nota de Matsumura
+15 Carta sin enviar
+16 Guion del programa
+17 Informe viejo
+18 Plano
+19 Pistola de ampollas
+20 Nota
+21 Palanca
+22 Nota de Tan
+23 Llave del coche
+24 Nota de Higuchi
+25 Álbum de Mayumi
+26 Joya
+100 Llave con el signo de Aries
+101 Llave de la sala de música
+102 Llave con el signo de Géminis
+103 Llave de la biblioteca
+104,112,114,116,118 Llave sin usar
+105 Llave del guardarropa
+106 Llave con el signo de Escorpio
+107 Llave de la escalera oculta
+108 Llave con el signo de Tauro
+109 Llave del desván
+110 Llave con el signo de Sagitario
+111 Llave del despacho
+113 Llave de la lencería
+115 Llave del garaje
+117 Llave de la despensa
+119 Llave del despacho (sala secreta)
+120 Partitura de alguna pieza,
+121 hallada en el guardarropa
+122 Placa con forma de luna,
+123 hallada en la sala de música
+124 Objeto con forma de ojo,
+125 hallado en la biblioteca
+126 Nota hallada en el cadáver
+127 del director Matsumura
+128 Sobre viejo del despacho
+130 Hallado en el despacho:
+131 guion de un viejo programa de TV
+132 Escrito viejo del despacho
+134 Plano de una máquina extraña,
+135 hallado en el despacho
+136 Pistola de forma extraña,
+137 hallada en la lencería
+138 Nota con un dibujo
+139 geométrico
+140 Herramienta metálica
+141 hallada en el garaje
+142 Nota que te ha dado Tan
+144 Llave de un coche, caída
+145 en el pasillo de la planta 2
+146 Libreta conseguida
+147 en el desván
+148 Álbum con las fotos
+149 que ha hecho Mayumi
+150 Objeto elaborado con
+151 una precisión increíble
+@565
+10300 El deseo de una joven
+10302-10307 Tan convierte a Natsuki en un ángel caído y su mano atraviesa a Okuyama. Tras una última confesión, una muerte atroz. Después no queda nada... El deseo de la joven devota no llegó a oídos de Dios...
+10310 Un asesino triste
+10312-10318 El cámara acude a la sala carmesí tras oír a Yukari pedir ayuda. Una extraña máquina la tortura... Tan lo observa complacido, pero el vagabundo enloquece de pronto, lo ataca y Tan muere.
+10320 El último juego
+10322-10328 La voz de Tan, al que creían muerto, resuena en la mansión: «¡Empieza el gran final! ¡Todos seréis monstruos!». ¡El cámara se dispone a salvar a las cuatro chicas de la maldición del demonio!
+10330 Una leve esperanza
+10332-10336 Hay un cuartito oculto al fondo del despacho, y en él, una última esperanza... Con las ampollas que rompen la maldición, el cámara corre en busca de las chicas.
+10340 El descenso del ángel caído
+10342-10345 Tal como planeaba Tan, uno tras otro nacen nuevos ángeles caídos. El cámara sigue atrapado en una pesadilla sin despertar...
+10350 Kirina, moribunda
+10352-10358 Tras encontrar a las chicas a salvo, el cámara va al garaje. Allí está Kirina, moribunda, y Tan la mira preocupado. Ella cuenta la verdad... Al saber que las cuatro chicas son las culpables, Tan sale solo, furioso.
+10360 Una muerte amarga
+10362-10366 El cámara sube tras Tan a la planta 2 y lo halla ensangrentado al fondo del pasillo. Sin fuerzas, Tan le confía a Kirina y muere.
+@566
+10200 El dueño del desván
+10202-10207 Con la llave que tenía el cadáver de Matsumura, el cámara va al desván, donde debe de estar Okuyama. Pero allí yace Higuchi, asesinado. ¡Un golpe por la espalda! El cámara pierde el conocimiento...
+10210 Sentimientos rotos
+10212-10218 ¿Cuánto tiempo ha pasado?... Cuando el cámara vuelve en sí, el cadáver de Higuchi ha desaparecido. Solo queda una nota con los detalles del montaje... Le habla con la mente a Yukari, pero ella no responde.
+10220 El sirviente rezagado
+10222-10227 El cámara ve que Yukari está bien y se reúne con Eri y Mayumi. ¡Vuelve a oírse agua en el baño! Le viene a la mente una imagen de pesadilla, y la mansión maldita no la desmiente...
+10230 La muerte de Ryoko
+10232-10238 El despacho, tras la biblioteca... Los tres aún tienen grabada la muerte de Aya cuando ven algo increíble: el cuerpo de Ryoko, metido en una caja de madera. La tragedia aún no ha terminado.
+10240 El ser deforme, otra vez
+10242-10248 El cámara lleva a Eri y a Mayumi al comedor. Las cuatro chicas se reencuentran, felices y aliviadas. Pero dura poco: el ser deforme reaparece y rompe la calma...
+10250 El que nadie invitó
+10252-10258 Tras encontrar a las chicas a salvo, el cámara va al garaje y se topa con un hombre sospechoso: un vagabundo que vive en la mansión. Siguiendo su consejo, el cámara se mete por el conducto.
+10260 La puerta abierta
+10262-10268 El conducto lleva a una sala a oscuras. A tientas, el cámara sube una palanca y da la luz. Después acciona otra en un panel sospechoso y se abre la puerta cerrada de la sala contigua.
+10270 La belleza carmesí
+10272-10278 La sala carmesí del sótano... Extrañas máquinas reciben al visitante, y en un rincón yace el cadáver de Kirina... El cámara solo puede rezar en silencio por el descanso de la belleza carmesí...
+10280 El pecador
+10282-10287 Okuyama, el productor y origen de la tragedia... El cámara encuentra al pecador y lo lleva ante los demás para que lo explique todo.
+10290 La verdad de la tragedia
+10292-10297 Okuyama no entiende cómo ha cambiado tanto su montaje. Entonces Tan revela toda la verdad: ¡él solo ha organizado esta tragedia!
+@567
+10100 Poltergeist
+10102-10108 Para calmar a las chicas, Ryoko las lleva a la sala de visitas. Al entrar, un poltergeist sacude la sala como un terremoto. El cámara nota algo raro arriba otra vez y sube a la planta 2.
+10110 El cadáver del baño
+10112-10118 Kirina avisa de que ha aparecido el ser deforme y el cámara corre arriba. Mika y Mayumi están bien, y los tres buscan a Aya... Un ruido extraño los lleva al baño, donde hallan a Aya, partida por la mitad...
+10120 El cadáver desaparecido
+10122-10127 Las chicas están conmocionadas por la muerte de Aya. Higuchi dice que el cadáver de Matsumura no está. ¿Quién y para qué? En el pasillo hay un rastro de sangre, como de algo arrastrado... El cadáver ha desaparecido.
+10130 La luna y el piano (
+10131 Kirina)
+10132-10138 El cámara consigue una partitura misteriosa y le pide a Kirina que la toque. Kirina toca el piano con soltura. Al terminar, cae del piano una extraña placa con forma de luna.
+10140 La luna y el piano (
+10141 Mika)
+10142-10148 El cámara consigue una partitura misteriosa y le pide a Mika que la toque. Mika toca el piano con torpeza. Al terminar, cae del piano una extraña placa con forma de luna.
+10150 Guiado por el sol y la luna
+10152-10157 El cámara coloca la placa lunar en la estatua del comedor. Se activa un mecanismo y aparece un pasadizo secreto. Cuando baja solo la escalera, se desata un poltergeist.
+10160 Natsuki, ensangrentada
+10162-10167 Al volver del sótano, el cámara oye gritar a Natsuki. Corre a la sala de visitas y la encuentra ensangrentada... No reacciona a nada. ¿Qué le ha pasado?...
+10170 La muerte de Kirina
+10172-10178 Kirina estaba con Natsuki, así que el cámara va a buscarla a la cocina. Allí ve un bulto tapado con una gran bandera. La aparta con mano temblorosa: es Kirina, ya muerta.
+10180 El regreso del muerto
+10182-10188 El grito de Ryoko resuena en la mansión. El cámara corre a maquillaje. ¡Allí está Matsumura, que debía estar muerto! Ensangrentado y tambaleante, muere allí mismo por segunda vez...
+10190 La confesión de Ryoko
+10192-10198 Tras la horrible muerte de Matsumura, Ryoko confiesa que el programa era un montaje. Pero lo que ocurre no es lo que habían planeado, y no oculta su desconcierto. Hay que encontrar a Okuyama, que lo ideó.
+@568
+10000 La mansión de la tragedia
+10002-10007 Okuyama y su equipo llegan a una mansión para grabar un programa de terror. Allí murieron siete personas en un misterioso crimen. Okuyama insinúa a las chicas que existe un ser deforme.
+10010 Instalar la cámara (
+10011 juegos)
+10012-10016 Ryoko deja descansar a Yukari, que está indispuesta. Mientras, siguen los preparativos del rodaje. El cámara decide poner la cámara de vigilancia en la sala de maquillaje.
+10020 Instalar la cámara (
+10021 dormitorio)
+10022-10026 Ryoko deja descansar a Yukari, que está indispuesta. Mientras, siguen los preparativos del rodaje. El cámara decide poner la cámara de vigilancia en el dormitorio de Yukari.
+10030 Un poder misterioso
+10032-10037 El cámara va al dormitorio para grabar a Yukari, pero lo que encuentra allí es su cuerpo espiritual. Ella le habla de sus misteriosos poderes.
+10040 La muerte del productor
+10042-10048 De pronto, un grito resuena en la mansión. El cámara corre a la sala de visitas, donde Eri y Natsuki lloran: dicen que han visto fuera a Okuyama cubierto de sangre. El cámara sale a comprobarlo.
+10050 Pájaros enjaulados
+10052-10056 Cuando el cámara va a salir, se cierran todas las puertas y ventanas. Matsumura intenta forzar la puerta, pero no cede. Están encerrados en la mansión maldita.
+10060 Tragedia en el monitor (
+10061 juegos)
+10062-10068 Se reparten para buscar una salida, sin éxito. Entonces Ryoko nota algo raro en la cámara de vigilancia: ¡en el monitor se ve a un ser deforme y siniestro moverse a espaldas de Kirina y las demás!
+10070 Tragedia en el monitor (
+10071 dormitorio)
+10072-10078 Se reparten para buscar una salida, sin éxito. Entonces Ryoko nota algo raro en la cámara de vigilancia: ¡en el monitor se ve a un ser deforme y siniestro acercarse a Yukari mientras duerme!
+10080 El ser deforme
+10082-10086 El cámara ve en el monitor lo que ocurre arriba y sube corriendo. Las chicas están a salvo, pero aterradas y confusas por la aparición del ser deforme.
+10090 El asesinato del Apocalipsis
+10092-10097 De pronto suena una música misteriosa. Está tan fuera de lugar que inquieta aún más a todos. Y se abre la puerta prohibida... Ante ellos aparece Matsumura, crucificado en la pared.
+@569
+100 El Apocalipsis (en ruso)
+101-105 Cuando suene la trompeta del séptimo ángel, se cumplirá el misterio de Dios, tal como lo anunció a sus siervos, los profetas...
+@570
+200 Genealogía de la nobleza rusa
+201-208 ... Mijaíl Higuchinski (1889-1950). Embajador soviético en Japón. Miembro de la Sociedad de Física de la URSS. Doctor en patología. Licenciado con honores del ejército. Obras: «El límite entre la mente y el cuerpo», «La tercera humanidad»...
+@571
+300 Estudio sobre los ángeles
+301-304 Los ángeles olímpicos... Quienes practican la magia de invocación veneran a estos siete ángeles. Estos son sus nombres y funciones...
+305 Aratron ...
+306 ángel que rige Saturno
+307 Bethor
+308 ... ángel que rige Júpiter
+309 Phaleg
+310 ... ángel que rige Marte
+311 Och
+312 ... ángel que rige el Sol
+313 Haggith
+314 ... ángel que rige Venus
+315 Ophiel
+316 ... ángel que rige Mercurio
+317 Phul
+318 ... ángel que rige la Luna
+@572
+400 Parapsicología
+401-410 ... Aquel experimento partió de una idea magnífica, sin precedentes en la historia... Ante la atenta mirada de los científicos, una extraña masa blanca brotó de la boca de la señora Tomita... El espíritu que decían que la poseía tomó su ectoplasma y se manifestó ante nuestros ojos...
+@573
+500 Libro de magia
+501-505 ... Este amuleto se conoce como el amuleto de Yhe... Muéstralo ante «los de las profundidades» y se rendirán a tu poder... Con el poder del sueño te mostrarán el camino... (figura)
+@574
+600-608 Libro rojo («La tercera humanidad»)... Superar el límite que traté en mi obra «El límite entre la mente y el cuerpo», es decir, el límite de la ingeniería humana, marcará el futuro de nuestro país... Ese es el primer paso hacia la «tercera humanidad» que propongo al Estado...
+@575
+700,710,720 Diario viejo
+701 21 de septiembre de 1913
+703-704 Al romper el séptimo sello, se cumplirá el misterio de Dios.
+711 23 de septiembre de 1913
+713-714 Es la hora de la siega. Que suene la trompeta.
+721 24 de septiembre de 1913
+723-724 Llenaré el cáliz de la ira de Dios con sangre del sacrificio.
+@576
+100-110 «Yo, Magokuro Isaya, me topé anoche por fin con el demonio que merodea por la casa. Era tan horrible que no hay palabras para describirlo. Y, sin embargo, aquel ser era real. Temo acabar cayendo en la locura, como mi difunta esposa. Usted es una autoridad en psiquiatría, y por eso le escribo: le ruego que me dé su opinión».
+@577
+100 «Accidente > despacho, al fondo >
+101 ampollas
+102 Aunque sea un ángel...
+103 aunque sea un ángel caído...»
+@578
+100 Proyecto Midnight
+101 ~ Apocalipsis de sangre ~
+102 «~ ESCENA 1 ~
+103 Víctima: Okuyama
+104-108 Muerte: caída (sangre falsa). Lugar: exterior. Nota: que se vea desde la sala de visitas. Situar antes allí a varias chicas».
+110 «~ ESCENA 2 ~
+111 Víctima: Matsumura
+112-114 Muerte: clavado a una carta náutica (sangre falsa, carta)
+115 Lugar: sala de música
+116-117 Nota: música (concierto para trompeta)».
+120 «~ ESCENA 3 ~
+121 Víctima: Higuchi
+122-124 Muerte: bañera con ácido sulfúrico (sangre falsa, ácido)
+125 Lugar: baño
+126-127 Nota: atraerlos allí con la aparición del asesino».
+130 «~ ESCENA 4 ~
+131 Víctima: Tan
+132-134 Muerte: cubierto de agujas y colgado del techo (sangre falsa, muchas plumas)
+135 Lugar: comedor
+136 Nota: los guía Ryoko».
+140 «~ ESCENA 5 ~
+141 Víctima: Ryoko
+142-143 Muerte: matanza espectacular (sangre falsa)
+144 Lugar: terraza y exterior
+145 Nota: gritos».
+150 «~ ESCENA 6 ~
+151 ¡Cámara oculta!
+152 ¡Era todo broma!
+153 ¿Nos perdonarán
+154 todos?»
+@579
+100-104 «Utilidad de las bajas frecuencias para controlar la conducta por estimulación cerebral. Instituto Aschendenk, sección de neurología»
+110-113 «Objetivo... Programar la conducta estimulando la sustancia gris que rodea el acueducto del mesencéfalo»
+120-121 «Contexto... Estimular cierta parte del cerebro»...
+122-123 «vuelve agresivos a varios animales, incluido el hombre»...
+124 «El Dr. Schmidt»...
+125-127 «logró controlarlo con estímulos de baja frecuencia (LFW)»
+130-131 «Método... Se usaron 5 varones sanos»
+132-134 «Tras la anestesia, extracto de un hongo sudamericano. Electrodos»
+135 «Estímulo LFW»...
+136 «ES»...
+137-138 «ECG y EEG registrados hasta el final de la operación»...
+140 «Resultado»...
+141-142 «Se emite la LFW de "señal"»...
+143-144 «Conducta de ataque con ira intensa»...
+145-148 «Al ver a otros animales, los mataron a todos en unos 10 minutos»...
+150 «Conclusión... Nosotros»...
+151 «Éxito»...
+152-155 «Esta técnica sirve para controlar fácilmente programas de conducta en humanos»...
+@580
+100 Yukari Fukui
+101-105 Tiene un don psíquico desde que nació. Es tan fuerte que prevé el futuro aunque no quiera. Pierde el conocimiento al llegar a la mansión.
+200 Mika Kaneda
+201-206 Es como la hermana mayor del grupo. Habla con cierta dureza, pero es porque se lo toma todo en serio. Sueña con triunfar en el mundo del espectáculo y se entrega de lleno a su trabajo.
+300 Eri Nomura
+301-305 Aunque tiene un aire de chico, se crio en el extranjero y es trilingüe: habla japonés, inglés y ruso. Alegre y activa, todos la quieren y anima al equipo de rodaje.
+400 Mayumi Uehara
+401-406 Es como la hermana pequeña de Mika, a la que adora. Chica peculiar, siempre lleva una cámara instantánea al cuello y hace fotos. Tiene poca experiencia y a veces le falta confianza.
+500 Natsuki Kato
+501-506 Va a un colegio cristiano. Devota y pura, cree en Dios de todo corazón. Alumna modelo, estudia hasta en los descansos del rodaje. Es la más joven del reparto.
+1100 Takashi Matsumura
+1101-1105 Director. Se entrega a su trabajo, pero hace lo que sea para que el programa sea bueno. Suele ser amable y cercano, pero si se enfada pierde los nervios y hasta da patadas.
+1200 Ryoko Kano
+1201-1206 Mánager y formadora de las nuevas. Conoce a Okuyama, el productor, desde hace tiempo. Es de edad parecida a las chicas y la quieren como a una hermana mayor, pero guarda las distancias y puede parecer algo fría.
+1300 Kirina Miwa
+1301-1306 Estilista, peluquera y maquilladora autónoma. Parece fría, pero es atenta y las chicas confían en ella. Previsora, hasta trae un juego de té para los descansos. Es eficiente y el equipo la valora mucho.
+1400 Kazunari Tan
+1401-1405 Técnico de sonido. Se puede contar con él cuando hace falta. Es muy observador y se fija en todo. Nunca le ha entusiasmado trabajar, y este encargo, todavía menos.
+2100 Vagabundo
+2200 Hideaki Okuyama
+2201-2205 Productor muy capaz, con mucha influencia en la cadena. Es despreocupado y nunca se sabe en qué piensa. Según quienes han trabajado con él, es bastante bromista...
+2300 Aya Okamoto
+2301-2306 Ayudante de dirección novata. Tiene poca experiencia, pero la suple con esfuerzo. Presume de aguante, aunque se preocupa demasiado. Es alegre y animada, y cae bien a todo el mundo.
+2400 Hideo Higuchi
+2401-2406 Director de arte. Famoso maquillador de efectos especiales. Para asustar a las chicas ha repartido por la mansión objetos como «manos» falsas y «máscaras mortuorias». Fan del cine de terror, sabe mucho de ocultismo.
+@581
+11 < EQUIPO >
+31 Productor|T. Ariga
+41 Director|M. Hirayanagi
+51 Ayudantes|M. Mukai
+61 |S. Sawada
+71 Script|C. Okuyama
+81 Redacción|T. Sakurai
+91 Imagen|S. Katayama
+101 Cámara|T. Miyazaki
+121 Luces|N. Takagi
+141 Sonido|S. Tan
+151 |A. Imai
+171 Arte|A. Nishikawa
+181 Decorado|N. Nakamura
+191 Atrezo|Y. Okui
+201 Vestuario|H. Sasaki
+211 Maquillaje|M. Machida
+221 Efectos|N. Shiotani
+231 Producción|K. Ehara
+251 Reparto|M. Shibasaki
+261 Montaje|T. Matsumura
+@582
+100 Yukari Fukui
+200 Mika Kaneda
+300 Eri Nomura
+400 Mayumi Uehara
+500 Natsuki Kato
+1100 Takashi Matsumura
+1200 Ryoko Kano
+1300 Kirina Miwa
+1400 Kazunari Tan
+2100 Vagabundo
+2200 Hideaki Okuyama
+2300 Aya Okamoto
+2400 Hideo Higuchi
+@583
+100 Inicio: en el autobús
+101 Inicio: llegada a la mansión
+102 Okuyama explica el programa
+103 El espíritu de Yukari
+104 La muerte de Okuyama
+105 Se cierran las persianas
+106 Atacadas por el ser deforme
+107 Matsumura, crucificado
+108 Poltergeist A
+109 Poltergeist B
+110 Hallan medio cuerpo de Aya
+111 Desaparece Matsumura
+112 Ambiente tenso
+113 Kirina prepara el té
+114 Mika toca el piano
+115 Kirina toca el piano
+116 Segunda muerte de Matsumura
+117 La confesión de Ryoko
+118 El cámara se desploma
+119 Llevan a Yukari al dormitorio
+120 Hallan el torso de Aya
+121 Aparece el ser deforme
+122 El ser deforme, otra vez
+123 El reencuentro de las chicas
+124 Aparece el vagabundo
+125 La verdad de la tragedia
+126 Salvar a Yukari
+127 El vagabundo estalla
+128 Eri estalla
+129 Mayumi estalla
+130 Mika estalla
+131 Yukari estalla
+132 Huida: se salvan todos
+133 Huida: solo Yukari
+134 Huida: solo Eri
+135 Huida: solo Mika
+136 Huida: solo Mayumi
+137 Huida: solo el cámara
+138 Epílogo: se salvan todos
+139 Epílogo: solo Yukari
+140 Epílogo: solo Eri
+141 Epílogo: solo Mayumi
+142 Epílogo: solo Mika
+143 Epílogo: solo el cámara
+144 Kirina, moribunda
+145 Un culpable inesperado
+146 Yukari, prisionera
+147 El antiguo ritual
+148 La mansión en llamas
+149 Cámara oculta
+150 Cumpleaños feliz
+151 El ritual de sangre
