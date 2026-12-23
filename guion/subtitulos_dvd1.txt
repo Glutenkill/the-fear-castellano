@@ -8,7 +8,7 @@
 # D08_A1C
 0.00-2.10 No, ¿qué es?
 2.10-3.30 ¿Esto?
-3.30-10.00 Son las estatuas de los siete ángeles del Apocalipsis.
+3.30-10.00 Son las estatuas de los siete\Nángeles del Apocalipsis.
 # D08_A1D
 0.00-4.10 Vaya...
 4.10-9.10 Aquí hay algo escrito que parece ruso.
@@ -46,12 +46,12 @@
 0.00-3.50 En «El ejército de las tinieblas»,
 3.50-8.30 ¿a qué época viaja el protagonista?
 # D08_A1L
-0.00-7.00 En «La matanza de Texas», ¿qué arma lleva el asesino?
+0.00-7.00 En «La matanza de Texas»,\N¿qué arma lleva el asesino?
 7.40-12.40 Desde luego, es algo que sirve para cortar.
 # D08_A1M
-0.00-7.00 ¿Cómo se llama el asesino de «Pesadilla en Elm Street»?
+0.00-7.00 ¿Cómo se llama el asesino\Nde «Pesadilla en Elm Street»?
 # D08_A1N
-0.00-7.00 En «Braindead», ¿qué transmite la infección zombi?
+0.00-7.00 En «Braindead», ¿qué\Ntransmite la infección zombi?
 7.20-8.80 Es un animal.
 # D08_A1O
 1.00-4.00 «La mosca».
@@ -60,16 +60,16 @@
 9.70-12.80 ¿cómo se llama la máquina de teletransporte?
 # D08_A1P
 0.00-2.60 En «Cabeza borradora»,
-2.60-6.80 ¿qué comida empieza a moverse de pronto en el plato?
+2.60-6.80 ¿qué comida empieza a\Nmoverse de pronto en el plato?
 # D08_A1Q
 0.00-5.00 En «Viernes 13»,
-5.00-9.50 ¿cómo se llama el campamento donde transcurre la historia?
+5.00-9.50 ¿cómo se llama el campamento\Ndonde transcurre la historia?
 # D08_A1R
-0.00-4.50 Halloween viene a ser como la verbena de los americanos, ¿no?
-4.50-11.30 ¿Y cómo se llamaba el asesino de «La noche de Halloween»?
+0.00-4.50 Halloween viene a ser como la\Nverbena de los americanos, ¿no?
+4.50-11.30 ¿Y cómo se llamaba el asesino\Nde «La noche de Halloween»?
 # D08_A1S
 0.00-4.40 Su maquillaje dio mucho que hablar en la época.
-4.40-11.40 Hablo de la secuela de «Un hombre lobo americano en Londres».
+4.40-11.40 Hablo de la secuela de «Un hombre\Nlobo americano en Londres».
 14.40-18.90 Sale un hombre lobo en París. ¿Cómo se titula?
 # D08_A1T
 0.00-1.30 ¡Increíble!
@@ -87,7 +87,7 @@
 # D08_A1X
 0.00-3.30 ¿De verdad te gusta el terror?
 # D08_A1Y
-0.00-7.56 Por cierto, el productor nos ha contado lo del crimen que hubo aquí.
+0.00-7.56 Por cierto, el productor nos ha\Ncontado lo del crimen que hubo aquí.
 8.10-14.60 ¿Cómo los matarían?
 14.60-18.50 Me intriga.
 # D08_A2
@@ -115,7 +115,7 @@
 1.70-4.30 A mí no me interesa nada, así que ni idea.
 4.30-5.50 ¡Hay que ver!
 # D10_A2
-0.00-4.40 Perdona, tengo que hablar un poco más con Ryoko. ¿Lo dejamos para luego?
+0.00-4.40 Perdona, tengo que hablar un poco más\Ncon Ryoko. ¿Lo dejamos para luego?
 4.40-5.60 Lo siento.
 # D10_A3
 0.00-3.20 Parece que va a ser una noche muy larga.
@@ -126,7 +126,7 @@
 8.60-10.30 Pero ¿qué dice?
 # D10_B2
 0.00-1.50 Perdona un momento.
-1.50-3.60 Aún no he terminado la reunión con el señor Okuyama.
+1.50-3.60 Aún no he terminado la\Nreunión con el señor Okuyama.
 3.60-5.70 Encárgate de grabar arriba.
 5.70-6.70 Vale.
 # D10_B3
@@ -170,7 +170,7 @@
 7.00-8.70 para llevarme bien con Okuyama, el productor.
 8.70-10.90 ¿Llevarte bien? ¿Cómo?
 10.90-13.40 ¡Ay, no me preguntes esas cosas!
-13.40-18.40 Si una chica dice que quiere llevarse bien con un hombre,
+13.40-18.40 Si una chica dice que quiere\Nllevarse bien con un hombre,
 18.40-21.40 ya te puedes imaginar a qué se refiere.
 # D13_A1B
 0.00-1.00 Ya.
@@ -203,11 +203,11 @@
 19.40-21.70 ¡Pues a esforzarse!
 # D13_A1F
 0.00-4.00 Lo siento, las chicas como tú no me...
-4.00-8.10 ¿Perdona? ¿Yo te lo digo por cumplir y tú me sueltas eso?
+4.00-8.10 ¿Perdona? ¿Yo te lo digo por\Ncumplir y tú me sueltas eso?
 8.10-9.50 No, es que...
 # D13_A1G
 0.00-4.10 Pero, pensando en mi carrera,
-4.10-6.30 me conviene llevarme bien con el señor Okuyama.
+4.10-6.30 me conviene llevarme bien\Ncon el señor Okuyama.
 6.30-7.30 ¿No?
 # D13_A1H
 0.00-2.40 Ah, ya entiendo.
@@ -261,7 +261,7 @@
 0.00-2.20 Ah, pues qué bien.
 2.20-3.20 Sí.
 # D13_B1E
-0.00-3.80 Yo creo que entre chicas no hay amistad de verdad.
+0.00-3.80 Yo creo que entre chicas\Nno hay amistad de verdad.
 3.80-7.10 ¡Qué va! Eso es un prejuicio.
 7.10-8.20 Tienes razón.
 # D13_B1F
@@ -275,7 +275,7 @@
 5.00-8.00 Mira las que he hecho antes.
 8.00-10.70 Toma.
 # D13_B1H
-0.00-3.60 Siempre estoy al otro lado, así que me pone nervioso.
+0.00-3.60 Siempre estoy al otro lado,\Nasí que me pone nervioso.
 3.60-6.70 ¡Venga, sonríe!
 # D13_B1I
 0.00-2.00 ¡Uy!
@@ -285,7 +285,7 @@
 11.40-13.60 ¿Eh? ¿Sí?
 13.60-16.60 ¿Se nota? Me lo dicen mucho.
 16.60-17.90 Ya me parecía.
-18.80-23.10 Mis padres dicen que tengo una sensibilidad distinta
+18.80-23.10 Mis padres dicen que tengo\Nuna sensibilidad distinta
 23.10-27.00 y que este mundillo me va, así que me apoyan.
 27.00-31.00 Y a mis amigos les parezco muy graciosa.
 # D13_B1J
@@ -307,9 +307,9 @@
 0.00-3.20 Una famosa con personalidad
 3.20-5.70 dura más que una «idol» de las de siempre.
 # D13_B4
-0.00-3.12 ¿Tú crees que valgo para los programas de variedades?
+0.00-3.12 ¿Tú crees que valgo para los\Nprogramas de variedades?
 # D14_A1
-0.00-5.50 Yukari está descansando en la habitación del fondo.
+0.00-5.50 Yukari está descansando\Nen la habitación del fondo.
 # D14_A2
 0.00-4.70 Ojalá Yukari se recupere pronto.
 # D14_A3
@@ -358,13 +358,13 @@
 2.90-7.10 Vaya susto.
 7.10-8.90 Me he preocupado de verdad.
 # D18A_C3
-0.00-4.50 Este programa debe de tener muchos trucos preparados.
+0.00-4.50 Este programa debe de tener\Nmuchos trucos preparados.
 4.50-8.50 Higuchi no es un maquillador cualquiera:
 8.50-11.20 es experto en efectos especiales.
 11.20-14.80 Pero que no use sangre falsa.
 14.80-17.00 Como me manche la ropa, me muero.
 # D18A_C4
-0.00-4.80 Tú también protege el objetivo de la sangre falsa.
+0.00-4.80 Tú también protege el\Nobjetivo de la sangre falsa.
 # D18B_A1A
 0.00-2.80 ¿Qué te pasa?
 2.80-6.20 No, por nada en especial.
@@ -386,7 +386,7 @@
 12.80-16.80 Quizá mi miedo sea distinto del tuyo.
 17.70-21.10 ¿De verdad tienes poderes?
 21.10-24.30 Sí, eso parece.
-24.30-30.40 Muchas veces veo o siento cosas que los demás no perciben.
+24.30-30.40 Muchas veces veo o siento cosas\Nque los demás no perciben.
 30.40-32.70 ¿Te doy mal rollo?
 # D18B_A1E
 0.00-4.10 Sí, no me lo puedo ni imaginar.
@@ -399,7 +399,7 @@
 # D18B_A1G
 0.00-6.00 ¿Y si vas ya con los demás?
 # D18B_A1H
-0.00-6.00 Vamos a impedir lo que va a ocurrir en esta casa.
+0.00-6.00 Vamos a impedir lo que\Nva a ocurrir en esta casa.
 6.00-8.60 Sí, haré todo lo que pueda.
 8.60-12.20 Yo estoy contigo.
 12.20-15.40 Vuelve ya con los demás.
@@ -411,7 +411,7 @@
 3.20-6.90 Baja ya a ver qué pasa.
 # D18B_A4
 0.00-4.40 ¿Tanto te preocupas por mí?
-4.40-10.80 Me alegra, pero ahora tienes otras cosas que hacer.
+4.40-10.80 Me alegra, pero ahora tienes\Notras cosas que hacer.
 # D20_A1
 0.00-1.70 ¿Qué? ¿Qué pasa?
 1.70-4.70 ¿Cómo que qué? ¿No ha oído el grito?
@@ -421,9 +421,9 @@
 # D21_A1
 0.00-2.40 Pero ¿qué está pasando?
 # D21_A2
-0.00-4.20 ¿Tendrá que ver con lo que me contó la señora del restaurante?
+0.00-4.20 ¿Tendrá que ver con lo que me\Ncontó la señora del restaurante?
 # D21_A3A
-0.00-4.70 Oye, antes he dicho que no me gusta el señor Okuyama...
+0.00-4.70 Oye, antes he dicho que no\Nme gusta el señor Okuyama...
 4.70-6.80 No se lo digas a nadie, ¿vale?
 # D21_A3B
 0.00-1.20 Gracias.
@@ -456,7 +456,7 @@
 0.00-1.60 No me lo puedo creer.
 1.60-4.80 Hace un momento estaba hablando con él.
 # D21_C2
-0.00-3.60 ¡Al señor Okuyama puede haberle pasado algo grave!
+0.00-3.60 ¡Al señor Okuyama puede\Nhaberle pasado algo grave!
 # D21_C3A
 0.00-3.60 ¿No será que te da miedo salir?
 # D21_C3B
@@ -540,7 +540,7 @@
 4.10-6.90 Está claro que me preocupo demasiado.
 6.90-8.10 Yo soy así.
 # D25_A2
-0.00-4.20 Cuando algo me preocupa, no paro de darle vueltas.
+0.00-4.20 Cuando algo me preocupa,\Nno paro de darle vueltas.
 # D25_A3
 0.00-3.80 Ya sé que no debería preocuparme...
 # D27_A0
@@ -663,14 +663,14 @@
 # D34A2_C1
 0.00-5.90 ¡Si no corres, las van a matar a las tres!
 # D34A3_A1
-0.90-3.84 Me preocupan las chicas de maquillaje. Ve a mirar.
+0.90-3.84 Me preocupan las chicas\Nde maquillaje. Ve a mirar.
 # D34A3_B1
 0.00-3.40 Oye, mira mejor por el piso de arriba.
 # D34A3_C1
 0.00-3.50 ¿Adónde ha ido?
 3.50-5.70 ¿No estará en otra habitación?
 # D34A4_A1
-0.00-3.10 También me preocupa Yukari, que está en el dormitorio.
+0.00-3.10 También me preocupa Yukari,\Nque está en el dormitorio.
 3.10-4.10 Ve a mirar.
 # D35A_A1A
 0.00-1.70 Matsumura.
@@ -688,7 +688,7 @@
 10.40-13.30 ¿Tú plantándole cara al director?
 13.30-15.54 ¡Te faltan cien años para eso, idiota!
 # D35A_A2
-0.00-5.00 Por cierto, antes he oído un ruido raro ahí arriba.
+0.00-5.00 Por cierto, antes he oído\Nun ruido raro ahí arriba.
 # D35A_A3
 0.00-4.30 Eh, no te olvides de tu trabajo.
 # D35C_A1
@@ -696,7 +696,7 @@
 # D35C_A2
 0.00-6.20 No parece que lleve muerto mucho tiempo.
 # D35C_A3
-0.00-6.50 ¿Habrá alguien más en la casa aparte de nosotros?
+0.00-6.50 ¿Habrá alguien más en la\Ncasa aparte de nosotros?
 # D35D_A1
 0.00-3.70 Higuchi, ¿qué haces?
 3.70-5.40 ¡Qué pesado!
@@ -717,7 +717,7 @@
 0.00-5.00 El niño de «La profecía» nació bajo el 666.
 5.00-7.80 ¿Cómo se llama?
 # D35D_A2E
-1.00-3.50 ¿Cómo se llama el muñeco de «Muñeco diabólico»?
+1.00-3.50 ¿Cómo se llama el muñeco\Nde «Muñeco diabólico»?
 3.50-7.00 «Me llamo...».
 # D35D_A2F
 0.00-4.10 Las películas de Drácula
@@ -728,23 +728,23 @@
 0.00-4.40 Cuando eligen a Carrie reina del baile,
 4.40-8.10 ¿qué le echan por la cabeza? ¿Te acuerdas?
 # D35D_A2H
-0.00-7.00 En la película «Cujo», ¿qué animal ataca a la gente?
+0.00-7.00 En la película «Cujo», ¿qué\Nanimal ataca a la gente?
 # D35D_A2I
 0.00-3.50 En la película «Christine»,
 3.50-7.60 ¿qué vehículo tiene el alma del diablo?
 7.60-9.70 Venga, piénsalo bien.
 # D35D_A2J
-1.00-8.00 En «Jóvenes y brujas», ¿cuántas chicas forman el grupo de magia negra?
+1.00-8.00 En «Jóvenes y brujas», ¿cuántas chicas\Nforman el grupo de magia negra?
 8.00-14.00 Una..., dos... ¿Eh?
 # D35D_A2K
 0.00-3.50 Ea, ea, ea...
-3.50-8.00 ¿En qué ciudad transcurre «La semilla del diablo»?
+3.50-8.00 ¿En qué ciudad transcurre\N«La semilla del diablo»?
 # D35D_A2L
 0.00-2.80 Pues no me molestes.
 # D35D_A2M
 0.00-3.00 ¡Increíble! ¡Las has acertado todas!
 # D35D_A2N
-0.00-7.10 ¡Uy, por poco! No las has acertado todas, pero es impresionante.
+0.00-7.10 ¡Uy, por poco! No las has acertado\Ntodas, pero es impresionante.
 # D35D_A2O
 0.00-3.20 No está mal, ¿no?
 3.20-5.40 Vaya,
@@ -768,7 +768,7 @@
 # D38_B2
 0.00-3.30 ¡Puede que maten a Yukari!
 # D38_B3
-0.00-2.88 ¿Es que no lo entiendes? ¡Yukari está en peligro!
+0.00-2.88 ¿Es que no lo entiendes?\N¡Yukari está en peligro!
 # D38_B4
 0.00-2.90 ¡Al dormitorio, al dormitorio!
 # D38_C1
@@ -784,7 +784,7 @@
 0.00-3.20 Yo me quedo aquí.
 3.20-5.73 Ve al dormitorio a ver a Yukari, por favor.
 # D38_D2
-0.00-3.50 ¿No te preocupa lo que le esté pasando a Yukari?
+0.00-3.50 ¿No te preocupa lo que\Nle esté pasando a Yukari?
 # D38_D3
 0.00-2.20 Como le pase algo a Yukari,
 2.20-4.50 será responsabilidad tuya.
@@ -798,7 +798,7 @@
 # D41A_A3
 0.00-4.20 ¿Estará bien el señor Okuyama?
 # D41A_B1
-0.00-5.10 ¡Hola, cámara! Te he visto por el monitor. ¡Has estado genial!
+0.00-5.10 ¡Hola, cámara! Te he visto por\Nel monitor. ¡Has estado genial!
 # D41A_B2
 0.00-3.60 Estoy bien pendiente de los monitores.
 # D41A_B3
@@ -811,7 +811,7 @@
 # D41A_CA3
 0.00-3.60 ¿No queda ninguna habitación por visitar?
 # D41A_CA4
-0.00-2.82 Conviene ir a todas las habitaciones que puedas.
+0.00-2.82 Conviene ir a todas las\Nhabitaciones que puedas.
 # D41A_CB2
 0.00-2.60 ¿Has encontrado algo?
 # D41A_CB3
@@ -826,19 +826,19 @@
 8.80-13.00 Pero ¿no te preocupa el señor Okuyama?
 # D41B_A1B
 0.00-1.00 Tienes razón.
-1.00-4.40 Con las persianas bajadas no podemos ni ver el cadáver.
+1.00-4.40 Con las persianas bajadas no\Npodemos ni ver el cadáver.
 4.40-6.30 ¿Quién le habrá hecho eso?
 6.30-9.30 ¿Podrá entrar y salir de la casa cuando quiera?
 9.30-11.60 Todo son preguntas.
 # D41B_A1C
-0.00-3.80 Ahora me preocupa más quien ha atacado a las chicas.
-3.80-6.70 Quizá el mismo que las atacó a ellas atacó al señor Okuyama.
+0.00-3.80 Ahora me preocupa más\Nquien ha atacado a las chicas.
+3.80-6.70 Quizá el mismo que las atacó a\Nellas atacó al señor Okuyama.
 6.70-9.60 Y si es así, ¿qué es lo que busca?
 # D41B_AA2
-0.00-4.50 ¿No hay ninguna pista del monstruo que atacó a las chicas?
+0.00-4.50 ¿No hay ninguna pista del\Nmonstruo que atacó a las chicas?
 # D41B_AB2
 0.80-2.50 ¿Qué tal? ¿Has encontrado algo?
-2.50-9.50 Lo de aquí dentro está todo oxidado. No sirve para nada.
+2.50-9.50 Lo de aquí dentro está todo\Noxidado. No sirve para nada.
 # D41C_A1A
 0.00-3.90 ¿No has encontrado al monstruo de antes?
 3.90-4.50 No.
@@ -877,7 +877,7 @@
 0.00-2.20 Sí, ya lo sé.
 2.20-6.50 En menudo rodaje nos hemos metido.
 6.50-9.60 La culpa es del sitio.
-10.20-12.70 A quién se le ocurre grabar donde hubo un crimen.
+10.20-12.70 A quién se le ocurre grabar\Ndonde hubo un crimen.
 12.70-15.10 Se han pasado.
 # D41C_B1C
 0.00-1.50 No puede ser.
@@ -905,7 +905,7 @@
 # D41C_B3
 0.00-3.70 ¿Saldremos de esta?
 # D41C_CA1
-0.00-5.70 Estoy preocupada. Ve a mirar al fondo del piso de arriba.
+0.00-5.70 Estoy preocupada. Ve a mirar\Nal fondo del piso de arriba.
 # D41C_CB1
 0.00-3.00 ¿De verdad no había nadie?
 # D41C_CC1
@@ -928,7 +928,7 @@
 2.40-6.30 Mmm, pero también pueden haber visto mal.
 6.30-11.50 La verdad, yo no creo en monstruos.
 11.80-15.40 Además, estudié una carrera de ciencias.
-15.40-20.20 Casi todo lo de los fantasmas se explica con la física.
+15.40-20.20 Casi todo lo de los fantasmas\Nse explica con la física.
 20.20-27.20 - ¿Pasa algo?\N- Nada, que no sabía que tenías carrera.
 27.80-29.20 Sí.
 29.20-31.10 ¿Te sorprende?
@@ -940,22 +940,22 @@
 42.10-44.30 una escuela de imagen
 44.30-45.50 me habría bastado.
 45.50-50.10 Y tienen razón.
-50.10-58.80 De no haber entrado en el club de cine de la universidad, no trabajaría en esto.
+50.10-58.80 De no haber entrado en el club de cine\Nde la universidad, no trabajaría en esto.
 58.80-63.20 Qué cosas tiene la vida, ¿verdad?
 # D41C_D2C
 0.00-3.20 No, no creo que sea eso.
 3.20-4.70 Yo tampoco, la verdad.
 4.70-8.60 No creo en monstruos.
 8.60-11.60 Además, estudié una carrera de ciencias.
-12.20-16.40 Casi todo lo de los fantasmas se explica con la física.
+12.20-16.40 Casi todo lo de los fantasmas\Nse explica con la física.
 16.40-19.90 ¿Eh? ¿Pasa algo?
 20.90-28.40 - Nada, que no sabía que tenías carrera.\N- Sí. ¿Te sorprende?\N- Un poco.
-28.40-33.70 Bueno, es normal. Mis padres también me lo dicen:
+28.40-33.70 Bueno, es normal. Mis\Npadres también me lo dicen:
 33.70-35.70 «¿Para esto fuiste a la universidad?».
 35.70-37.80 Para ser ayudante de dirección,
 37.80-40.00 una escuela de imagen
 40.00-41.70 me habría bastado.
-41.70-50.37 Y tienen razón. De no haber entrado en el club de cine, no trabajaría en esto.
+41.70-50.37 Y tienen razón. De no haber entrado en\Nel club de cine, no trabajaría en esto.
 53.60-57.90 Qué cosas tiene la vida, ¿verdad?
 # D41C_D3A
 0.00-4.70 Yo me quedo aquí. Tú busca en otro sitio.
@@ -971,10 +971,10 @@
 8.60-12.20 No es que haya hecho deporte,
 12.20-14.00 pero resistencia me sobra.
 14.00-17.10 Con el proyecto de fin de carrera
-17.10-20.51 me pasaba hasta tres días sin dormir por los experimentos.
+17.10-20.51 me pasaba hasta tres días sin\Ndormir por los experimentos.
 20.90-26.90 Ah, y además aguanto muy bien el alcohol.
-26.90-31.00 Cuando acabemos el trabajo, ¿vamos a tomar algo?
-31.00-34.30 Bueno, a un sitio sencillo, de brochetas de pollo.
+26.90-31.00 Cuando acabemos el trabajo,\N¿vamos a tomar algo?
+31.00-34.30 Bueno, a un sitio sencillo,\Nde brochetas de pollo.
 # D41C_D3E
 0.00-1.20 Sí, vale.
 1.20-2.91 ¡Beberemos hasta el amanecer!
@@ -1130,7 +1130,7 @@
 6.0-7.6 ¡Perdona!
 # D70A_A1H
 0.0-2.0 Bueno, es que eso...
-2.0-7.0 ¡Qué malo! Podías haber mentido y decir que me salvarías.
+2.0-7.0 ¡Qué malo! Podías haber mentido\Ny decir que me salvarías.
 # D70A_A1I
 0.8-3.0 Pero es trabajo, qué se le va a hacer.
 3.0-5.7 A mí me gusta este trabajo.
@@ -1145,8 +1145,8 @@
 1.5-4.0 Ya sabía yo que no lo entenderías.
 4.0-5.5 Pero, ¿sabes?
 # D70A_A1L
-0.00-4.00 Al principio creía que era un trabajo que solo podía hacer yo,
-4.00-8.50 pero resulta que hay un montón de gente para sustituirte.
+0.00-4.00 Al principio creía que era un\Ntrabajo que solo podía hacer yo,
+4.00-8.50 pero resulta que hay un montón\Nde gente para sustituirte.
 8.50-10.15 Últimamente lo pienso mucho.
 # D70A_A1M
 0.00-1.20 Es verdad.
@@ -1191,7 +1191,7 @@
 5.20-7.70 Si hay algo que no entiendas, dímelo.
 7.70-9.50 Quizá pueda ayudarte un poco.
 # D70A_A2
-0.00-4.00 Aunque en un rodaje así no harán falta los idiomas.
+0.00-4.00 Aunque en un rodaje así\Nno harán falta los idiomas.
 # D70A_A3
 0.00-3.40 Oye, ¿no tienes que grabar a las demás?
 # D70A_A4
@@ -1199,19 +1199,19 @@
 # D70A_B1A
 0.00-2.30 Ah, ¿esto?
 2.30-5.20 Es que he faltado a las clases de verano.
-5.20-7.50 Quiero entrar en la universidad por recomendación,
-7.50-11.30 pero, tal como voy, tengo que esforzarme mucho.
+5.20-7.50 Quiero entrar en la universidad\Npor recomendación,
+7.50-11.30 pero, tal como voy, tengo\Nque esforzarme mucho.
 # D70A_B1B
 0.00-1.30 Es verdad.
 1.30-5.20 ¿A que sí? Por eso tengo que esforzarme.
 # D70A_B1C
 0.00-1.70 Seguro que puedes.
 1.70-4.00 No, imposible.
-4.00-5.90 La universidad que quiero pide una nota altísima.
+4.00-5.90 La universidad que quiero\Npide una nota altísima.
 5.90-7.40 Pero lo intentaré.
 # D70A_B1D
 0.00-2.70 Ánimo con los estudios y con el trabajo.
-2.70-7.10 Trabajar puedo cuando quiera. Mis padres tienen contactos.
+2.70-7.10 Trabajar puedo cuando quiera.\NMis padres tienen contactos.
 # D70A_B1E
 0.00-2.00 Tampoco está mal esa opción.
 2.00-5.00 Ah, pero no se lo cuentes a los demás.
@@ -1244,7 +1244,7 @@
 # D70A_BA2
 0.00-4.90 Seguro que el cielo es un lugar maravilloso.
 # D70A_BB2
-0.00-4.00 Perdona, no me molestes, que estoy estudiando.
+0.00-4.00 Perdona, no me molestes,\Nque estoy estudiando.
 # D70A_BB3
 0.00-3.10 Haz tu trabajo como es debido, por favor.
 # EXTRA
@@ -1257,9 +1257,9 @@
 # S002
 8.80-10.20 Que no, hombre...
 10.20-11.20 ¿Y eso qué es?
-11.20-16.00 Oye, el rodaje de hoy da un poco de mal rollo, ¿no?
+11.20-16.00 Oye, el rodaje de hoy da\Nun poco de mal rollo, ¿no?
 16.00-18.80 ¿Ah, sí?
-18.80-21.40 Pues claro. Vamos precisamente porque da mal rollo.
+18.80-21.40 Pues claro. Vamos precisamente\Nporque da mal rollo.
 21.40-23.80 A lo mejor sale algo de verdad.
 23.80-26.30 Eso son solo rumores.
 26.30-28.80 Mejor no armar jaleo por eso, ¿no?
@@ -1273,7 +1273,7 @@
 48.70-49.20 Sí.
 49.20-51.10 Vaya, hombre.
 51.10-55.00 Por eso os dije que no contarais con Yukari.
-55.00-62.44 Pero es la chica con poderes psíquicos. Le dará mucho más ambiente.
+55.00-62.44 Pero es la chica con poderes psíquicos.\NLe dará mucho más ambiente.
 62.70-65.30 Voy a ver cómo está.
 73.90-77.10 Señor director...
 77.10-80.10 ¿No sería mejor llevarla al hospital?
@@ -1303,24 +1303,24 @@
 67.00-69.00 ¡Yukari!
 69.00-71.00 ¡Yukari!
 # S005_0
-1.0-9.0 Esta mansión se construyó como legación rusa antes de la guerra ruso-japonesa,
+1.0-9.0 Esta mansión se construyó como legación\Nrusa antes de la guerra ruso-japonesa,
 9.0-14.0 pero hubo un crimen y murieron siete personas.
 14.0-18.0 ¿Un crimen? ¿Aquí?
-18.0-23.0 Los cuerpos parecían atacados por una fiera salvaje...
+18.0-23.0 Los cuerpos parecían atacados\Npor una fiera salvaje...
 23.0-28.0 o por un monstruo. Estaban irreconocibles.
-29.0-33.0 Y al culpable, el embajador ruso, también lo hallaron muerto.
+29.0-33.0 Y al culpable, el embajador ruso,\Ntambién lo hallaron muerto.
 33.0-35.0 ¿En serio?
 35.0-39.0 Aunque solo apareció una parte del cadáver.
-39.0-43.0 Por eso hay quien dice que en realidad no murió.
+39.0-43.0 Por eso hay quien dice\Nque en realidad no murió.
 43.0-47.0 Pero ya no puede seguir vivo, ¿no?
-47.0-54.0 Después, la casa pasó por varias manos: unos marqueses, las fuerzas de ocupación...
+47.0-54.0 Después, la casa pasó por varias manos:\Nunos marqueses, las fuerzas de ocupación...
 54.0-58.0 Y cada vez ocurría algo espantoso.
 58.0-62.0 Hasta que al final acabaron por abandonarla.
 63.0-66.0 ¿Algo espantoso? ¿Como qué?
 66.0-68.0 Pues, según cuentan...
 68.0-72.0 por aquí aparece un monstruo.
-73.0-78.0 Un ser deforme, horripilante y sediento de sangre.
-78.0-83.0 En fin, chicas como vosotras vais a pasar una noche en esta casa maldita.
+73.0-78.0 Un ser deforme, horripilante\Ny sediento de sangre.
+78.0-83.0 En fin, chicas como vosotras vais a\Npasar una noche en esta casa maldita.
 83.0-89.0 ¿Qué ocurrirá? De eso va el programa.
 90.0-93.0 Lo que pueda pasar no lo sé ni yo.
 93.0-96.0 Así que andaos con cuidado.
@@ -1337,7 +1337,7 @@
 126.0-129.0 Tan se la ha llevado a un dormitorio de arriba.
 129.0-131.0 Voy un momento a ver cómo está.
 131.0-132.0 Vale.
-132.0-139.0 Usaremos la sala de juegos de arriba para maquillaros. Venid todas.
+132.0-139.0 Usaremos la sala de juegos de\Narriba para maquillaros. Venid todas.
 139.0-141.0 ¡Vale!
 141.0-146.0 Ah, encárgate de los monitores.
 147.0-149.0 Sí, ya lo hago yo.
@@ -1371,24 +1371,24 @@
 0.9-2.9 No, hombre, aquí no se dice que no.
 2.9-4.4 Se dice que sí.
 # S006A_6A
-0.0-3.8 Bueno, yo estaré por ahí hablando con la mánager.
+0.0-3.8 Bueno, yo estaré por ahí\Nhablando con la mánager.
 3.8-7.1 Te encargo la grabación.
 # S006A_6B
 0.0-2.0 Bueno...
 2.0-7.0 ¿Mmm? ¿Qué te pasa, Eri?
-7.0-12.3 ¿No os da la impresión de que en esta casa hay fantasmas de verdad?
+7.0-12.3 ¿No os da la impresión de que en\Nesta casa hay fantasmas de verdad?
 12.3-14.0 ¿Eh?
 # S006A_7
 0.0-0.9 Pues sí.
-0.9-5.8 ¿Verdad? Es que antes he oído una cosa que me tiene inquieta.
+0.9-5.8 ¿Verdad? Es que antes he oído\Nuna cosa que me tiene inquieta.
 # S006A_8
 0.0-2.8 Ojalá tengas razón, pero...
-2.8-7.2 Es que antes he oído una cosa que me tiene inquieta.
+2.8-7.2 Es que antes he oído una\Ncosa que me tiene inquieta.
 # S006A_9
 0.0-1.9 ¿En el restaurante de carretera?
 1.9-5.3 Sí, me lo ha contado la señora de allí.
 5.3-8.5 Dice que a veces se oyen voces raras aquí.
-8.5-13.3 Por eso ni la gente de la zona se acerca a la casa.
+8.5-13.3 Por eso ni la gente de la\Nzona se acerca a la casa.
 13.3-15.1 Ya... ¿Será verdad?
 15.1-18.0 Seguro que lo dijo para asustarnos.
 18.0-20.0 Ojalá sea eso.
@@ -1400,7 +1400,7 @@
 35.1-38.7 Como cansada. Y a veces, de mal humor.
 38.7-39.9 Es normal, ¿no?
 39.9-42.6 Con la de guerra que le damos...
-42.6-48.5 Pero el que no sé en qué estará pensando es el señor Okuyama.
+42.6-48.5 Pero el que no sé en qué estará\Npensando es el señor Okuyama.
 48.5-50.1 A mí no me cae bien.
 50.1-53.5 ¿Sí? Pues a mí me cae peor Matsumura.
 53.5-55.0 ¡Oye, Natsuki!
@@ -1412,9 +1412,9 @@
 11.6-14.3 ¿De vigilancia? De eso no sabía nada.
 14.3-16.1 ¿Ah, no? ¿No te lo habían dicho?
 16.1-19.3 Verás: ponemos la cámara de vigilancia...
-19.3-24.3 y captamos sus caras de miedo auténtico, sin perder detalle.
+19.3-24.3 y captamos sus caras de miedo\Nauténtico, sin perder detalle.
 24.3-25.7 Qué mal gusto.
-25.7-29.0 Quería ponerlas en el dormitorio y en maquillaje,
+25.7-29.0 Quería ponerlas en el\Ndormitorio y en maquillaje,
 29.0-31.1 pero solo hemos conseguido una.
 31.1-33.5 Elegid vosotros el sitio.
 33.5-37.6 Decide tú, cámara.
@@ -1435,11 +1435,11 @@
 # S007_3
 0.00-1.40 Ya lo sé.
 1.40-3.30 Claro.
-3.30-6.40 Perdona. Soy una novata y encima te doy órdenes.
+3.30-6.40 Perdona. Soy una novata\Ny encima te doy órdenes.
 # S007_4
 0.00-2.50 Estas cosas no se me dan bien.
 2.50-6.50 No puede ser. Es la introducción del programa.
-6.50-10.10 Tiene que notarse que el miedo se acerca poco a poco.
+6.50-10.10 Tiene que notarse que el\Nmiedo se acerca poco a poco.
 10.10-11.60 Cuento contigo.
 # S007_5
 0.00-2.40 Espero unas buenas imágenes.
@@ -1460,7 +1460,7 @@
 4.40-6.30 es que, no sé, me da pereza.
 # S010_0
 0.00-4.90 ¿Todavía no hay fecha de emisión?
-4.90-14.40 A finales de septiembre, en principio, pero depende de los partidos de béisbol.
+4.90-14.40 A finales de septiembre, en principio,\Npero depende de los partidos de béisbol.
 14.40-15.93 Pues qué se le va a hacer.
 # S013_0
 0.00-7.00 ¡Ah! ¿Ya estás grabando? Pues avisa.
@@ -1470,8 +1470,8 @@
 17.60-20.10 Pues mira, casi me da envidia.
 20.40-21.90 ¿Eh? ¿Por qué?
 21.90-24.50 Porque así no tendría que pasar miedo.
-24.50-28.40 ¿Eh? ¿Entonces nosotras vamos a pasar miedo seguro?
-28.40-33.50 Aunque no pase nada, hay que hacer como que sí.
+24.50-28.40 ¿Eh? ¿Entonces nosotras\Nvamos a pasar miedo seguro?
+28.40-33.50 Aunque no pase nada,\Nhay que hacer como que sí.
 33.50-36.00 ¡Pero qué cosas dices, Mika!
 36.00-37.20 Es lo que pide el programa.
 37.20-39.50 Qué cruda eres.
@@ -1505,7 +1505,7 @@
 5.00-7.30 No te asustes.
 7.30-8.80 Soy yo.
 8.80-10.20 Yukari.
-12.90-20.23 No te hablo con la voz, sino directamente con la mente. ¿Me crees?
+12.90-20.23 No te hablo con la voz, sino\Ndirectamente con la mente. ¿Me crees?
 # S015_3
 0.00-3.30 Ah, menos mal.
 # S015_4
@@ -1583,17 +1583,17 @@
 41.10-43.90 Lo habréis confundido con un perro salvaje.
 43.90-45.50 Pero es que...
 46.50-48.50 ¡no parecía un perro!
-48.50-53.20 ¿Puedes mirar donde dicen que está el señor Okuyama?
+48.50-53.20 ¿Puedes mirar donde dicen\Nque está el señor Okuyama?
 53.20-55.50 De acuerdo, dejádmelo a mí.
 55.50-59.50 Ten cuidado. Aunque sea un perro, es peligroso.
 # S022_0
 10.10-12.50 ¿Qué pasa?
 12.50-19.20 No se abre. ¡La ventana no se abre!
 19.20-21.80 ¿Cómo que no?
-21.80-25.30 ¡Oíd! ¡Han bajado las persianas de la sala de visitas!
+21.80-25.30 ¡Oíd! ¡Han bajado las\Npersianas de la sala de visitas!
 25.30-27.60 No solo allí. ¡También en la entrada!
 27.60-30.60 ¿Qué ha pasado?
-31.70-33.90 Las ventanas de maquillaje se han cerrado de golpe.
+31.70-33.90 Las ventanas de maquillaje\Nse han cerrado de golpe.
 33.90-35.60 ¿También las de maquillaje?
 35.60-37.60 ¿Cómo que «también»?
 37.60-39.60 No me digas que...
@@ -1633,7 +1633,7 @@
 0.00-2.90 No, a mí también me intriga.
 2.90-8.10 Menos mal, no soy la única.
 8.10-11.70 ¿La única? ¿Qué quieres decir?
-11.70-18.30 Es que me preocupo mucho más que los demás.
+11.70-18.30 Es que me preocupo\Nmucho más que los demás.
 # S025_7
 0.00-5.10 La víspera de un rodaje me pongo nerviosísima
 5.10-7.50 y lo compruebo todo mil veces.
@@ -1740,7 +1740,7 @@
 2.60-5.50 Lo sé, no pasa nada.
 5.50-10.50 Importan más los hechos que las palabras.
 # S040_5
-0.00-6.60 Por cierto, siguiendo con lo de antes, ¿por qué tu conciencia...?
+0.00-6.60 Por cierto, siguiendo con lo de\Nantes, ¿por qué tu conciencia...?
 # S040_6
 0.00-4.00 Cuando mi cuerpo está en peligro,
 4.00-8.30 mi conciencia vuelve a él a la fuerza.
@@ -1778,7 +1778,7 @@
 8.30-9.00 ¿Un lío?
 9.00-11.40 Ah, espera un momento.
 # S049_0
-0.00-7.44 Creo que me ha sentado mal la tempura del mediodía. Lo siento, ¿eh?
+0.00-7.44 Creo que me ha sentado mal la\Ntempura del mediodía. Lo siento, ¿eh?
 7.70-13.00 Higuchi, no es momento para eso.
 13.80-15.70 No sé de qué hablas,
 15.70-18.00 pero yo también lo estoy pasando fatal.
@@ -1818,7 +1818,7 @@
 66.50-69.50 ¡Ángeles del nuevo Apocalipsis!
 69.50-72.50 Ha llegado la hora de que se agote la sangre
 72.50-77.50 de los siete ángeles del antiguo Apocalipsis.
-77.50-82.30 ¡Derramemos ahora la sangre de los últimos ángeles!
+77.50-82.30 ¡Derramemos ahora la sangre\Nde los últimos ángeles!
 82.30-86.40 Están locos. Están todos locos.
 86.40-87.90 ¡Mira!
 87.90-94.90 Ellas son los últimos ángeles.
@@ -1831,7 +1831,7 @@
 135.60-139.30 ¡Ya basta, todos!
 139.30-141.50 Kirina, ¿qué haces tú?
 141.50-144.40 Se acabó esta farsa ridícula.
-144.80-151.80 Mientras no se derrame la sangre de los siete ángeles
+144.80-151.80 Mientras no se derrame la\Nsangre de los siete ángeles
 153.00-155.10 y no se apague la llama de su vida,
 155.10-158.20 ¡Él no descenderá!
 158.20-160.70 ¡Vosotros!
@@ -1849,4 +1849,4 @@
 8.60-15.60 Tan...
 15.90-18.40 Aquello...
 18.40-23.10 Lo que vimos en la oscuridad, ¿qué era?
-23.10-30.10 Hay puertas secretas que el ser humano no debe abrir.
+23.10-30.10 Hay puertas secretas que el\Nser humano no debe abrir.
