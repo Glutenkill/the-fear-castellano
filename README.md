@@ -82,7 +82,7 @@ La ISO original no se modifica. Si ya aplicaste una beta anterior, repite los pa
 
 - Los gritos, llantos y jadeos sin palabras no llevan subtítulo, a propósito.
 - Los diálogos se han transcrito con reconocimiento de voz y traducido con ayuda de IA: puede haber alguna frase mal entendida.
-- Probada en emulador (PCSX2). Falta probarla en una PS2 real.
+- Probada en emulador (PCSX2) y en PS2 original (modelo fat).
 
 ## Cambios
 
