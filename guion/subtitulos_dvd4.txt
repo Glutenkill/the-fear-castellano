@@ -1,0 +1,820 @@
+# DD3_A1
+2.42-3.14 ¿Qué era eso?
+4.38-6.20 ¿Qué demonios está pasando?
+6.69-8.20 Ya has oído lo que ha contado Tan.
+8.78-11.11 Lo he oído, sí, pero...
+12.22-15.69 es todo tan irreal que no entiendo nada.
+# DD3_A2
+1.50-2.68 No hay salvación.
+2.68-3.66 Nos salvaremos.
+4.46-5.92 Créetelo: nos salvaremos.
+6.91-8.80 Si fuera un thriller psicológico, todavía...
+10.37-12.30 pero esto es terror puro.
+12.55-13.95 No nos salvamos ni de broma.
+# DD3_A3
+1.57-2.62 Se acabó.
+3.20-3.90 No se ha acabado.
+3.90-6.92 Mayumi, dijiste que te esforzarías.
+8.09-8.59 Lo dije...
+9.87-12.85 Dije que me esforzaría, pero ya no puedo.
+13.61-15.93 Por mucho que luches, lo imposible es imposible.
+# DD3_A4
+0.00-1.82 Me voy a morir.
+3.35-4.38 Me voy a morir.
+5.88-7.52 No quiero, pero me voy a morir.
+8.42-9.10 ¡No te vas a morir!
+9.10-11.86 ¡Que sí!
+11.86-13.48 ¡No hay otra salida!
+# DD3_A5
+0.00-2.34 Papá...
+2.34-4.60 Mamá...
+# DD3_B1
+1.05-5.44 No me lo creo. Que un cuerpo humano acabe así...
+6.02-9.50 Sí. Tan, por usarlo, ya es malo,
+9.50-11.74 pero los que inventaron esto son demonios.
+12.91-15.90 Ya no me fío de nadie.
+# DD3_B2
+1.36-2.48 ¿Seguro, cámara?
+2.93-4.32 ¿No vas a ayudar a Yukari?
+5.37-7.96 ¡Puede acabar como Natsuki!
+# S133
+1.84-2.92 Qué asco.
+4.32-5.50 No os metáis conmigo.
+6.25-9.20 Qué cara tiene, mira que presentarse aquí.
+9.85-11.82 Ya lo sé, perdonadme.
+11.82-15.12 ¡No digas tonterías, que ha muerto gente!
+15.71-19.30 No lo entendéis, ¿verdad? ¿Por\Nqué no os enseño el cadáver?
+19.30-23.26 Ah...
+30.22-36.87 Mirad bien.
+40.30-40.80 ¿Es de mentira?
+40.72-41.80 Sí.
+42.67-44.96 Esto se lo encargué a Higuchi.
+44.96-46.82 Entonces...
+48.05-49.25 ¿lo que nos atacó...?
+51.99-53.25 Era esto.
+54.61-56.25 Y los cadáveres, todos,
+56.25-57.69 se los encargué a Higuchi.
+59.15-61.17 Explíquenos qué significa esto.
+61.17-62.71 Sí.
+64.57-66.25 La idea era ir sacando cadáveres
+66.25-68.21 imitando el Apocalipsis.
+69.37-71.25 Hasta el segundo salió bien,
+71.89-73.33 pero de repente se torció todo
+75.04-75.87 y nosotros también nos llevamos un susto.
+76.79-81.70 Pensamos que era cosa de Ryoko o\Nde Higuchi y nos quedamos a ver.
+82.53-86.58 Ryoko y los suyos creían que era cosa\Ndel señor Okuyama y se quedaron a ver,
+89.28-93.40 y el señor Okuyama creía que era\Ncosa de Ryoko y se quedó a ver.
+94.93-95.55 ¿Eh? ¿Y Ryoko y los demás?
+95.55-99.55 ¿Cómo?
+99.55-101.55 ¿Qué pasa?
+102.81-104.05 Ryoko ha muerto.
+104.05-104.95 ¿Eh?
+104.95-107.67 Y Matsumura, y Kirina,
+107.67-108.69 y Higuchi también.
+109.31-110.57 ¿Pero qué dices?
+110.57-111.35 ¿Quién ha sido?
+111.35-113.11 ¿Eh?
+115.03-116.43 El plan del señor Okuyama, ya sabe,
+117.24-120.43 acababa cuando aparecía el cadáver de\NMatsumura en la sala de música, ¿no?
+120.43-122.85 Señor Okuyama...
+123.84-126.57 - Buen trabajo.\N¿Cómo?
+127.76-131.15 Su programa no tenía ninguna gracia,
+131.15-134.20 así que le he dado un poco de color.
+134.20-136.20 ¿Color a qué?
+138.41-139.38 Ah...
+139.68-143.30 ¿Así que has sido tú?
+143.30-144.58 ¿Pero qué...?
+146.61-148.50 Entonces, ¿y Ryoko?
+149.21-150.40 Que le digo que ha muerto.
+153.49-155.28 Señor Okuyama, para captar el\Nmiedo humano con una cámara,
+156.07-158.05 no sirve enseñar cadáveres de pega.
+159.24-161.89 Tienen que ser de verdad.
+162.62-166.73 Usted, que tanto presume de\Nlo auténtico, me extraña.
+168.16-172.50 Con los cadáveres falsos de Higuchi\Nsolo se podía hacer un montaje falso.
+172.50-173.50 Tan...
+176.02-177.00 ¿Pero qué estás diciendo?
+177.00-178.50 Pues eso:
+179.23-181.00 con la colaboración de todos,
+184.99-185.65 los cadáveres
+186.16-187.51 los he hecho de verdad.
+188.48-189.83 Impresionaban, ¿eh?
+190.27-192.73 Este tío está loco.
+193.42-194.21 Ah, sí.
+199.85-201.49 ¿Qué es eso?
+201.77-208.49 Ya lo veis: un mando a distancia.
+211.95-218.95 Así que lo que creíamos un\Npoltergeist era solo un truco.
+221.33-224.77 ¿Eh? -
+229.65-230.80 ¡Natsuki!
+230.80-232.80 ¡Natsuki!
+232.80-239.80 ¡Impresionante!
+244.66-250.80 La señorita cayó enseguida en la sugestión.
+259.07-260.75 Parece que es de las que se lo creen todo.
+261.24-261.97 ¿Qué le has hecho?
+263.48-264.89 En el momento justo, con este mando,
+264.89-267.05 emito baja frecuencia y se activa la sugestión.
+268.64-272.49 Y ya tenemos un robot asesino de primera.
+272.49-278.71 A ver, ¿a quién le toca ahora? ¿A ti? ¿A ti?
+279.70-280.70 Natsuki...
+282.74-283.70 La siguiente víctima.
+283.70-286.70 Venga.
+287.70-288.98 ¡Para!
+288.98-291.46 ¡Para, Natsuki!
+292.22-293.64 ¿No me reconoces?
+293.64-295.92 ¡Tan!
+295.92-297.62 ¡Serás...!
+297.62-299.12 ¿Qué tal?
+299.85-304.65 Buen clímax, ¿eh? Disfrutadlo,\Nque costó mucho prepararlo.
+311.80-318.80 ¿Qué piensas hacer con Natsuki?
+326.50-328.50 ¡Uaaah!
+328.50-330.50 ¡Para, Natsuki!
+350.20-351.33 ¿Qué te pasa, Natsuki?
+351.33-358.33 ¿Estás bien?
+364.25-368.33 Yo...
+369.92-371.89 Yo...
+377.22-378.16 Natsuki...
+378.16-383.10 Yo...
+391.05-395.15 ¿Qué dices, Natsuki?
+398.47-399.15 Perdón...
+399.15-403.15 Perdón...
+405.33-406.09 Perdonadme.
+407.89-408.89 Ya lo sé, ya lo sé.
+408.89-412.59 ¿Qué te pasa,
+428.45-432.99 Natsuki?
+438.60-445.60 Vaya, vaya, vaya.
+445.94-448.80 Natsuki ha reventado, ¿eh?
+449.54-451.20 Si no cumplen la misión en un tiempo determinado,
+451.20-457.34 la presión interna de las chicas sube de\Ngolpe, sus fluidos se dilatan y revientan.
+457.34-460.28 ¿Revientan...?
+460.63-462.65 Qué horror...
+462.94-468.17 Esperad todas aquí.
+# DD3_B3
+1.31-4.44 ¿Tan frágil es el cuerpo humano?
+# DD3_B4
+0.33-3.98 Que una persona le haga esto a otra...
+# DD3_B5
+1.10-3.84 ¿Qué demonios somos los humanos?
+# DD3_C1
+0.00-2.40 ¡No!
+2.40-3.22 Tranquila.
+3.22-3.84 ¡Socorro!
+3.84-5.02 ¡No!
+5.02-6.12 ¡No!
+6.12-8.34 Venga, tranquilízate.
+# DD3_C2
+3.91-6.32 La mano, de golpe...
+6.32-10.32 ¿Cómo puede hacer algo así?
+11.48-12.36 No es humano.
+13.20-17.28 Seguramente es por la máquina del sótano.
+18.24-19.04 Aun así...
+# DD3_C3
+2.84-4.56 Se acabó todo.
+5.48-7.50 Se acabó la serie de los lunes.
+9.68-11.10 Era mi sueño.
+11.86-14.50 Estaba a punto de cumplirse.
+14.84-18.78 No te rindas, luchemos por sobrevivir.
+19.03-21.66 ¿Crees que sobreviviremos?
+22.05-23.05 Claro que sí.
+26.35-29.63 Ojalá sobrevivamos.
+# DD3_C4
+2.09-4.88 Ya me da igual, quiero volver al pueblo.
+5.82-6.88 Dejo lo de ser artista.
+7.49-8.62 Dejo de vivir sola.
+9.99-12.67 No te vengas abajo, mantén la cabeza fría.
+12.67-14.59 Ya no puedo más.
+15.68-18.35 Oye, cámara, llévame a casa.
+# DD3_C5
+4.78-7.00 Adiós, mi sueño.
+7.12-11.76 Adiós, yo.
+# DD5A_A1
+0.26-2.82 Yukari, ¿estás bien? ¿Puedes andar?
+3.76-5.76 Sí, más o menos.
+7.73-10.98 Antes, el hombre que se convirtió en\Nmonstruo pasó por aquí hacia arriba.
+11.41-13.00 ¿¡Eh!?
+14.07-14.87 Hay que ir a ayudar a todos.
+# DD7A1_A1
+0.53-2.18 Confío en ti, cámara.
+# DD7A1_A2
+0.33-1.86 Confío en ti de verdad.
+# DD91_A1
+1.38-6.28 ¿Has oído el aviso de antes?\N¿Voy a acabar como Natsuki?
+6.28-9.75 No, no quiero.
+10.94-13.33 Cámara, ayúdame. Haz algo.
+# DD91_A2
+1.65-3.76 Ayúdame, ayúdame.
+# DE0A1_A1
+1.76-6.06 Oye, ¿yo también me convertiré en\Nun monstruo y mataré a alguien?
+6.06-8.68 No quiero.
+9.77-10.94 No quiero eso.
+# DE0A1_A2
+1.53-4.14 Antes que convertirme en un monstruo,
+5.64-7.24 antes que matar a alguien...
+# S135A_0
+3.19-4.78 Hay que ir a ayudar a todos.
+5.66-7.92 Yukari, vamos juntos.
+9.52-10.32 Gracias.
+# S135_0
+0.00-7.00 Cámara...
+7.00-9.50 Ah...
+9.75-12.20 Ya has llegado.
+13.10-20.76 Llegas en buen momento. Justo ahora Yukari\Ntambién se va a convertir en ángel.
+20.76-22.50 ¿Ángel?
+23.03-25.74 - ¿Qué quieres decir?\NMirad.
+28.08-31.90 - ¡Yukari!\N¡Para!
+31.90-36.65 Ángeles son los humanos que, al quitarles la\Nprotección con la baja frecuencia de este mando,
+38.46-43.65 se convierten en ángeles\Ncaídos, ¡o sea, en demonios!
+45.59-47.20 ¡Yukari acaba de convertirse en ángel!
+47.20-48.96 Ya todos los que están en esta casa,
+48.96-51.50 menos usted y yo, se han convertido en ángeles.
+51.50-54.50 ¿Qué?
+56.28-57.50 Entonces las demás chicas también...
+61.24-62.10 ¿Para qué?
+64.41-68.18 El final de la tragedia tiene que\Nser más espectacular en imagen.
+68.18-70.10 ¿Solo por eso?
+71.30-72.62 Pues sí.
+72.62-74.18 ¿Algún problema?
+77.10-79.34 Es que el plan del señor Okuyama era aburridísimo.
+79.64-81.00 Todo lo preparado, echado a perder.
+84.13-84.82 El otro día fui a proponerle un montón de cosas
+84.82-86.04 y el señor Okuyama pasó de mí.
+86.83-88.26 Y ayer me pasé la noche sin dormir.
+88.26-93.50 ¿Por eso?
+93.50-95.44 Los que no entienden lo que siento
+95.44-98.34 pueden morirse todos.
+100.09-100.94 ¿Lo dices en serio?
+100.94-102.76 Todas han vivido sin entender nada.
+102.76-107.30 Así que ya pueden morir sin remordimientos.
+107.30-108.68 La verdadera diversión,
+109.97-112.00 su propia muerte, viene ahora.
+112.56-113.38 Adelante:
+114.86-116.44 disfrute de mi drama.
+148.54-151.10 Yukari, ¿estás bien?
+161.27-163.33 ¿Me reconoces?
+166.65-168.09 Estoy bien.
+168.09-169.09 Es solo...
+169.09-169.59 solo...
+169.53-172.43 que me encuentro mal.
+177.29-181.41 ¿Mm?
+196.40-198.40 ¿Mm?
+202.98-205.40 Todo según el plan.
+210.35-215.35 Mis planes siempre son perfectos.
+215.35-222.35 ¿Qué has hecho?
+226.22-229.45 El drama no se puede detener.
+229.45-232.11 Aunque yo desaparezca,
+232.11-236.71 mis ángeles tienen que convertirse en demonios.
+240.23-246.42 «A partir de ahora, enviaré la\Nseñal a cada uno de los ángeles».
+250.15-253.05 «Cuando oigan la señal, todas... todas...».
+255.33-258.99 se convertirán en demonios como Natsuki. Es decir:
+259.34-264.33 si no cumplen la misión a tiempo...
+264.33-267.20 ¿A tiempo? ¿Hasta cuándo?\NNo.
+271.11-273.26 Cada una tiene un tiempo distinto.
+273.26-275.04 A ver,
+276.33-279.48 ¿quién será la primera en convertirse en demonio?
+282.50-285.29 Ya es tarde.
+285.29-288.55 Ya está todo programado.
+291.14-292.77 Qué suerte tiene usted.
+292.77-296.01 Podrá ver a gusto
+297.32-298.95 el Apocalipsis oscuro
+298.95-301.42 en el que los ángeles se vuelven demonios.
+304.34-309.24 ¡Oye! ¿Qué hay que hacer para\Nque vuelvan a la normalidad?
+309.24-313.34 ¡Maldita sea!
+315.49-316.37 Tiene que haber alguna forma.
+# S136_0
+0.00-7.00 Cámara, ¿qué hago?
+8.34-12.74 Si puedo, me gustaría ir contigo.
+# S136_1
+0.00-0.82 Vale.
+0.82-2.76 ¿De verdad?
+2.76-4.80 Pero...
+# S136_2
+0.35-4.50 No, es peligroso. Escóndete\Nen algún sitio, Yukari.
+7.40-8.60 Vale.
+9.08-11.52 Pero ¿dónde?
+# S136_3
+0.96-7.00 Soy débil, y si pasa algo, seré\Nun estorbo para ti, ¿verdad?
+# S136_4
+1.09-2.18 Puede ser.
+3.86-6.82 Vale, entonces me esconderé en algún sitio.
+# S136_5
+0.47-1.80 Eso no es verdad.
+1.80-3.80 Sí que lo es.
+6.45-10.60 Porque no quiero que te pase nada por mi culpa.
+13.65-14.66 Me esconderé en algún sitio.
+# S136_6
+0.73-4.86 Si te escondes, al fondo del pasillo\Nestá el garaje, allí estarás a salvo.
+4.86-5.86 Vale.
+# S137A_0
+0.45-6.20 ¡Cámara!
+7.84-13.20 Menos mal.
+14.79-17.27 Pensé que ya no había nada que hacer.
+17.27-19.47 Qué miedo.
+20.36-21.77 Sola, qué miedo.
+21.77-23.85 Sí.
+24.35-26.59 Pero aguanta un poco más.
+26.59-29.43 Voy a encontrar la forma de salvar a todas.
+30.10-31.13 ¿Puedo ir contigo?
+31.13-34.13 No, eso no.
+34.13-35.55 Escóndete aquí.
+39.61-42.55 ¿Sola? No, no quiero estar\Nsola. Es horrible: Mika y Eri
+47.14-49.20 no querían estar con Mayumi.
+49.20-51.48 Eso me dijeron.
+52.33-54.34 Es porque estar juntas es peligroso.
+54.92-57.08 No se sabe quién se convertirá en monstruo.
+57.85-61.07 Ah, era eso.
+61.70-64.79 Claro. Nadie te odia, Mayumi.
+66.41-68.31 Así que sé fuerte y aguanta.
+72.11-75.94 Sí. Esperaré. Confío en ti, cámara.
+76.33-78.06 Eso es, así me gusta.
+# S137_0
+5.00-8.46 ¡Por aquí!
+11.45-16.91 ¿Qué pasa?
+23.23-23.74 ¡Oye!
+40.63-42.36 Cámara, ¿estás bien?
+42.36-45.34 Yo también te ayudo.
+46.39-47.18 Luchemos juntos.
+48.31-51.20 Gracias. Con Yukari a mi lado...
+51.20-56.88 Esto...
+56.88-57.38 Esto...
+56.92-59.80 Esto...
+# S138A_A1
+14.50-20.34 Eri, al fondo del pasillo está\Nel garaje, escóndete allí.
+20.34-25.50 No, yo voy contigo.
+# S138A_A2
+0.00-1.46 Ah, sí.
+1.46-5.70 Perdona por ponértelo difícil.
+6.81-9.40 Me voy al garaje.
+# S140A_A2
+12.80-19.80 Cámara...
+22.64-24.90 Ya pasó, no te preocupes.
+26.74-28.14 Me has salvado.
+29.19-31.10 Gracias, cámara.
+31.73-32.70 Pues claro.
+32.70-34.50 Vamos.
+# DE0B_A1
+1.31-2.84 ¿Qué le va a pasar a Yukari?
+# DE0B_B1
+0.61-4.16 ¡Yukari va a morir como Natsuki!
+# DE0B_C1
+1.02-3.80 Por favor, salva a Yukari.
+# S138A_A3
+0.29-3.00 No, vete al garaje.
+4.26-8.00 Vale, entonces...
+# S138A_B1
+0.00-7.00 Mayumi...
+9.40-10.90 Mayumi,
+10.90-14.72 al fondo del pasillo está\Nel garaje, escóndete allí.
+16.26-17.24 ¿No puedo quedarme contigo?
+# S138A_B2
+0.26-2.10 No, es peligroso.
+2.71-6.58 Ya veo, te preocupas por Mayumi. Qué ilusión.
+6.58-7.58 Date prisa.
+8.70-9.99 Pues te espero en el garaje.
+10.66-11.97 Ten cuidado tú también, cámara.
+# S138A_B3
+0.56-2.68 Puedes quedarte, pero...
+5.96-8.68 No, la verdad es que si voy contigo, te molesto.
+9.13-11.64 Yo no te voy a servir de ayuda,
+11.64-13.54 al revés, seré un estorbo.
+14.24-15.04 Estaré en el garaje.
+# S139_A0
+13.75-14.55 Cámara...
+# S139_A1
+0.00-7.00 ¿Qué estaba haciendo?
+12.21-14.62 ¿No me habré puesto como Natsuki?
+# S139_A2
+0.00-2.94 Bueno...
+2.94-7.04 Pero ya pasó.
+8.01-10.24 Por favor, no se lo cuentes a nadie,
+10.87-12.14 que me puse así.
+12.78-13.38 No lo diré.
+14.23-16.91 Ahora escóndete en el\Ngaraje, al fondo del pasillo.
+# S139_A3
+0.60-3.00 No, solo estabas inconsciente.
+3.68-8.00 ¿De verdad? Ah, menos mal.
+8.42-11.20 Si me hubiera puesto así, se\Nacabaría mi carrera de «idol».
+11.75-13.18 Me alegro de que estés bien.
+13.77-16.05 Al fondo del pasillo está\Nel garaje, escóndete allí.
+16.36-19.39 Sí. Ten cuidado tú también, cámara.
+# S139_B0
+10.78-17.20 Ah, cámara... Yo...
+# S140B_2
+2.46-7.00 Se la va a llevar el monstruo.
+# S140B_3
+2.93-7.00 Es Yukari.
+# S140B_4
+2.78-6.92 ¡Yukari!
+6.92-8.92 ¡A Yukari se la lleva el monstruo!
+# S140B_5
+2.87-6.30 ¡Es Yukari, qué horror!
+# S140B_6
+2.93-7.00 ¡El monstruo se la lleva!
+# S140B_7
+2.63-7.00 Se la va a llevar...
+7.66-9.00 Se la va a llevar...
+# S140_1B0
+17.29-18.09 Cámara...
+# S140_1R2
+0.75-7.00 Yo...
+14.75-15.75 ¿No será que...?
+16.51-18.87 Ya pasó.
+18.87-21.17 Menos mal.
+21.17-27.35 Pero ¿no te habré hecho algo, cámara?
+27.67-28.75 No te preocupes.
+29.89-32.57 Lo siento, de verdad, lo siento.
+33.11-34.99 No, no es culpa tuya, Mayumi.
+34.99-38.83 Todo esto es culpa de Tan.
+40.74-42.06 Venga, vamos.
+42.06-44.36 Sí.
+# S140_2R2
+0.00-7.00 ¿No será que yo...?
+11.74-13.66 Ya...
+14.25-16.93 pasó.
+17.44-23.93 Pero ¿no te habré hecho algo, cámara?
+24.43-26.01 No te preocupes.
+26.40-28.91 Lo siento, de verdad, lo siento.
+29.78-32.55 No, no es culpa tuya, Mayumi.
+32.55-37.31 Todo esto es culpa de Tan.
+38.43-41.41 Venga, vamos.
+# S140_3B0
+0.00-2.88 En el próximo episodio...
+20.81-24.65 Cámara...
+# S140_5R2
+9.45-11.91 Yo...
+11.91-14.31 ¿No será que...?
+15.62-18.15 Ya pasó.
+18.15-19.13 ¿Sí?
+20.32-20.82 Menos mal.
+24.85-27.80 Pero ¿no te habré hecho algo, cámara?
+28.63-30.38 No te preocupes.
+32.03-33.10 Lo siento,
+33.38-34.86 de verdad, lo siento.
+36.11-38.06 No, no es culpa tuya, Mayumi.
+39.01-42.66 Todo esto es culpa de Tan.
+42.66-45.02 Venga, vamos.
+46.25-47.97 Sí.
+# S141_A1
+8.65-10.55 Buenas noches.
+13.15-16.15 Sí.
+# S141_A2
+11.41-11.91 Cámara...
+13.30-13.92 ¡Cámara!
+13.92-19.54 Gracias.
+23.16-25.40 ¿De verdad? ¡Gracias!
+25.40-32.40 Uy, ¿me he emocionado demasiado?
+34.64-36.85 Un poquito.
+38.71-41.27 Más importante, ¿y los demás?
+41.27-45.69 ¿No me digas que no ha podido ser?
+45.69-49.89 No ha podido ser.
+# S141A_1
+18.60-21.90 Tranquila.
+28.40-30.70 Vamos a escapar de aquí sanos y salvos.
+30.70-32.54 Allá vamos.
+32.54-33.88 Agárrate fuerte.
+38.06-40.10 ¡En marcha!
+40.89-43.39 Buenas noches.
+# S141A_2
+3.45-7.00 Bien, Yukari, sube al coche.
+15.00-22.00 ¡Este programa es todo mío!
+26.08-29.20 ¡No os dejaré hacer lo que queráis!
+29.20-31.86 Ese es... ¡Tan!
+32.15-35.04 Todavía seguía vivo.
+35.41-39.30 Siento una voluntad maligna.
+39.30-43.65 Yukari, agárrate fuerte.
+43.65-46.27 Este programa...
+46.27-51.63 ¡el momento estelar!
+52.67-53.29 ¡El momento estelar!
+54.61-55.33 ¡El momento estelar!
+55.33-57.45 ¡El momento estelar!
+69.35-71.45 ¡En marcha!
+# S141A_3
+0.00-7.00 Eri,
+8.85-10.65 sube al coche.
+10.65-14.25 Yukari...
+14.25-21.25 ¡Este programa es todo mío!
+25.95-26.90 ¡No os dejaré hacer lo que queráis!
+26.90-29.34 Tan... todavía seguía vivo.
+30.42-32.66 ¿Por qué? ¡Rápido! ¿Por qué?
+32.66-35.20 Eri, agárrate fuerte.
+37.05-39.65 Este programa...
+39.65-45.03 ¡el momento estelar!
+46.06-46.87 ¡Es el momento estelar!
+48.00-48.99 ¡Es el momento estelar!
+61.80-66.54 ¡En marcha!
+# S141A_4
+9.29-9.88 Mika, sube al coche.
+9.88-14.80 Yukari...
+18.85-25.85 ¡Este programa es todo mío!
+31.55-33.15 ¡No os dejaré hacer lo que queráis!
+34.02-36.53 Tan... todavía seguía vivo.
+36.53-38.03 ¡No, no, no!
+38.03-41.03 ¡Arranca, arranca ya!
+41.28-42.91 Mika, agárrate fuerte.
+44.75-47.39 Este programa...
+47.39-52.73 ¡el momento estelar!
+53.76-54.55 ¡Es el momento estelar!
+55.70-56.69 ¡Es el momento estelar!
+69.50-74.26 ¡En marcha!
+# S141A_5
+0.00-7.00 Mayumi, sube al coche.
+12.95-15.17 Yukari...
+15.17-22.17 ¡El programa es todo mío!
+27.30-28.87 ¡No os dejaré hacer lo que queráis!
+28.87-32.35 Tan... todavía seguía vivo.
+32.35-33.75 ¡No, no, no!
+33.75-34.35 ¡Socorro!
+35.72-36.22 ¡Arranca ya!
+36.13-37.85 Mayumi, agárrate fuerte.
+37.85-41.91 Este programa...
+48.33-50.92 ¡el momento estelar, el momento estelar!
+64.19-65.65 ¡En marcha!
+# S141A_B1
+1.84-3.16 Venga, subid rápido.
+9.06-15.75 Tranquilas.
+17.70-19.11 Vamos a escapar de aquí sanos y salvos.
+19.11-20.87 Allá vamos.
+21.49-23.49 Agarraos fuerte.
+# S141A_B2
+1.99-7.00 Venga, subid rápido.
+11.66-16.55 Tranquilas.
+19.49-20.75 Vamos a escapar de aquí sanos y salvos.
+21.79-22.70 Allá vamos.
+23.59-26.16 Agarraos fuerte.
+# S141A_B3
+1.58-2.92 Venga, subid al coche.
+9.30-13.62 ¡Que empiece el gran final!
+13.62-18.86 ¡Es él!\NTranquilas.
+18.86-22.05 Vamos a escapar de aquí sanos y salvos.
+22.05-24.05 Allá vamos.
+24.05-25.95 Agarraos fuerte.
+# S141A_B4
+1.93-2.96 Venga, subid.
+7.03-9.72 ¿Verdad?
+9.72-12.58 Esa voz...
+13.95-17.27 -\NTranquilas.
+17.27-21.91 Vamos a escapar de aquí\Nsanos y salvos. Allá vamos.
+22.21-24.85 Agarraos fuerte.
+# S141A_B5
+1.81-3.00 Venga, subid.
+6.02-8.00 ¡Que empiece el gran final!
+8.00-10.00 ¡Es él!
+10.00-12.00 ¿Esa voz?
+12.00-15.00 Tranquilas.
+15.35-19.54 Vamos a escapar de aquí\Nsanos y salvos. Allá vamos.
+19.54-21.56 Agarraos fuerte.
+# S141A_B6
+1.78-2.90 Venga, subid.
+5.27-8.88 ¡Es él!
+8.88-10.78 ¡No puede ser!
+10.78-15.00 Tranquilas.
+15.39-18.88 Vamos a escapar de aquí\Nsanos y salvos. Allá vamos.
+19.18-20.86 Agarraos fuerte.
+# S141A_B7
+1.66-3.12 Todas, subid rápido.
+11.67-17.80 Tranquilas.
+21.99-22.95 Vamos a escapar de aquí sanos y salvos.
+23.64-26.89 Allá vamos. Agarraos fuerte.
+# S141_A2A
+13.00-20.00 Cámara...
+24.40-26.80 ¡Cámara!
+30.15-31.90 Gracias.
+37.65-39.82 Gracias de verdad.
+39.82-46.82 Uy, ¿me he emocionado demasiado?
+50.46-51.76 Un poquito.
+55.85-58.76 Más importante, ¿y los demás?
+59.08-61.90 ¿No me digas que...
+66.05-67.14 no ha podido ser?
+# S141_A3A
+0.00-2.24 ¡Yukari!
+2.56-3.18 Menos mal.
+3.18-4.56 ¡Te has salvado!
+4.87-6.42 ¡Cámara, eres increíble!
+# S141_A3B
+0.00-2.16 ¡Yukari!
+2.16-3.75 Menos mal, ¡te has salvado!
+# S141_A3C
+0.00-2.62 ¡Yukari!
+2.62-4.58 ¡Cámara, eres increíble!
+# S141_A3D
+0.00-2.50 ¡Yukari!
+3.59-5.20 Menos mal, ¡te has salvado!
+5.69-7.26 ¡Cámara, eres increíble!
+# S141_A3E
+0.00-3.86 ¡Yukari! ¡Te has salvado!
+# S141_A3F
+0.00-1.94 ¡Yukari!
+3.19-5.06 Menos mal, ¡te has salvado!
+# S141_A3G
+0.00-2.82 ¡Cámara, eres increíble!
+# S141_B1
+35.91-42.40 Cámara...
+43.81-47.81 Cámara...
+# S141_B2A
+0.00-2.46 ¡Yukari!
+2.46-5.06 Con lo que hemos aguantado hasta ahora...
+5.06-6.42 ¿Por qué?
+# S141_B2B
+0.00-3.18 ¡Yukari!
+3.80-10.18 Con lo que hemos aguantado hasta ahora...
+# S141_B2C
+0.00-4.20 Yukari, ¿por qué?
+# S141_B2D
+0.00-2.06 ¡Yukari!
+2.06-5.72 Con lo que hemos aguantado hasta ahora...
+6.51-7.58 ¿Por qué?
+# S141_B2E
+0.00-2.66 ¡Yukari!
+# S141_B2F
+0.00-3.46 ¡Yukari!
+3.46-10.46 Con lo que hemos aguantado hasta ahora...
+# S141_B2G
+0.00-2.40 Yukari...
+3.77-4.36 ¿Por qué?
+5.33-6.42 ¿Por qué?
+# S141A_B8
+0.56-3.06 Todas, subid al coche.
+9.86-12.44 ¡Que empiece el gran final!
+12.44-13.94 Esa voz...
+13.94-15.68 ¡Es él!
+15.68-18.50 Tranquilas.
+19.20-20.60 Vamos a escapar de aquí sanos y salvos.
+21.60-24.96 Allá vamos, agarraos fuerte.
+# S141A_B9
+0.58-3.18 Todas, subid al coche.
+11.61-15.60 Tranquilas.
+22.23-22.95 Vamos a escapar de aquí sanos y salvos.
+23.89-25.15 Allá vamos.
+26.23-27.25 Agarraos fuerte.
+# S141A_BA
+1.90-3.32 Todas, subid al coche.
+4.83-7.26 ¡Que empiece el gran final!
+7.26-8.66 ¡Es él!
+8.66-10.42 ¡No puede ser!
+10.42-14.45 Tranquilas.
+15.53-16.37 Vamos a escapar de aquí sanos y salvos.
+16.37-18.19 Allá vamos.
+18.61-19.41 Agarraos fuerte.
+# S143A_0
+9.85-16.79 Hemos salido vivos.
+19.45-22.29 Nos hemos salvado.
+28.40-32.06 Todo arde.
+32.06-35.14 Lo puro
+35.14-37.72 y lo impuro,
+37.72-40.76 las llamas
+41.75-43.25 lo consumen todo.
+43.25-49.15 ¿Será así el fuego del infierno?
+49.15-53.15 Qué bonito.
+65.50-70.54 Con esto se acaba todo.
+70.54-74.98 Todo arde hasta desaparecer.
+# S143B_2A
+0.00-5.80 Hemos salido vivos.
+5.80-10.54 Nos hemos salvado.
+# S143B_2B
+0.00-1.58 Hemos
+1.58-5.18 salido vivos.
+# S143B_2C
+0.00-2.96 Nos hemos salvado.
+# S143B_3A
+0.00-4.68 Todo arde.
+4.68-9.25 Lo puro
+10.14-16.25 y lo impuro, las llamas lo consumen todo.
+# S143B_4A
+1.41-3.86 ¿Será así el fuego del infierno?
+3.86-7.68 Qué bonito.
+# S143B_4B
+3.22-4.04 El fuego del infierno,
+5.21-6.18 ¿será algo así?
+# S143B_4C
+0.50-2.24 Qué bonito.
+# S143B_5A
+0.00-7.00 Con esto se acaba todo.
+9.85-14.61 Todo arde hasta desaparecer.
+# S143B_6A
+0.00-6.98 Gracias,
+6.98-9.28 cámara.
+# S143B_6B
+0.00-3.84 Gracias,
+3.84-5.58 cámara.
+# S143B_6C
+0.00-5.20 Gracias,
+# S143B_6D
+0.00-5.64 Gracias,
+# S143C_0
+0.00-7.00 Yukari...
+12.30-14.80 Gracias.
+18.34-21.80 Como tu corazón estaba dentro de mí,
+22.20-25.58 pude ser fuerte.
+25.58-27.88 No.
+30.29-31.35 Ya lo eras de antes.
+31.98-42.35 «Eres una persona muy fuerte. Estando dentro de\Nti, yo también sentía la fuerza de tu corazón. Con
+46.47-52.40 esa fuerza me protegiste».
+# S143D_0
+10.94-13.87 «Para el necio, hacer maldad es como un juego».
+16.62-17.61 Son palabras de la Biblia:
+20.15-21.55 «Para el necio,
+23.76-24.97 hacer maldad es como una diversión».
+27.13-28.97 Jugando así con la vida de las personas...
+32.84-33.75 Eri, ¿qué piensas hacer ahora?
+35.49-37.25 Han pasado demasiadas cosas en una noche.
+38.16-40.87 Vendrán a entrevistarme de los magacines,
+41.89-44.99 y puede que sea una oportunidad\Npara lanzarme como artista,
+46.82-48.76 pero es como aprovecharse de la desgracia ajena.
+48.76-50.66 No me gusta.
+50.66-54.30 ¿Y qué harás?
+55.30-58.30 Igual me apunto a una\Nuniversidad de Estados Unidos.
+58.30-60.30 Pero
+61.70-63.30 antes...
+67.80-69.30 gracias.
+69.30-72.94 Menos mal que estabas tú.
+# S143E_0
+10.00-17.00 La cara que has puesto
+24.85-26.41 era muy chula.
+26.41-28.13 ¡Mentira!
+30.12-33.05 Guardaré esta foto como un tesoro.
+35.21-39.73 Si yo hubiera estado más\Natento, habría salvado a todos.
+40.06-41.39 Eso no es verdad.
+43.27-45.45 Todos saben lo mucho que te has esforzado, cámara.
+45.45-46.03 ¿Tú crees?
+46.03-51.33 Yo...
+51.33-54.91 me habría gustado hablar
+54.91-57.75 otra vez con Mika.
+# DC4B_A1
+0.30-6.16 Esas chicas se llamaban a sí mismas\Nlos ángeles del Apocalipsis.
+8.45-12.96 Pero ellas solas no podrían\Nhacer algo tan horrible.
+# DC4B_A2
+0.95-4.52 Cámara, por favor, Tan...
+5.50-8.62 Por mi culpa ya no ve lo que tiene delante.
+# DC4B_A3
+1.04-1.54 Date prisa.
+1.50-4.12 Yo estoy bien.
+# DC4B_A4
+0.82-4.12 Cámara, por favor, ocúpate de él.
+# DC4B_AA1
+0.49-1.32 ¿Está bien?
+# S124A_0
+3.82-6.08 Ah, cámara.
+6.08-6.70 ¡Kirina!
+7.00-9.46 No me malinterpretes: estaba viva.
+13.21-14.35 ¿Qué ha pasado?
+15.01-16.59 Entré en el garaje y la encontré tirada.
+17.49-20.15 Sea como sea, llevémosla al comedor y curémosla.
+# S124B_0
+3.93-4.66 ¿Estás bien?
+14.45-17.45 Cámara...
+17.45-24.30 ¿Qué ha pasado?
+24.30-27.06 No... ¿quién ha sido?
+27.06-29.34 Natsuki...
+29.34-31.26 Natsuki está bien.
+31.26-33.02 Más importante: el que intentó matarte...
+33.02-34.56 ¡Que fue Natsuki!
+34.56-36.04 ¡Natsuki!
+37.25-40.15 Ah... yo estaba allí y entonces
+40.64-43.95 Natsuki de repente se volvió loca.
+44.55-49.95 Y luego, los cuatro demonios... además de Natsuki,
+51.48-52.63 Mika, Eri
+52.63-57.95 y Mayumi me rodearon con una mirada terrible.
+57.95-60.51 Esos ojos...
+60.51-62.50 con esos ojos...
+62.78-64.30 cuando sentí que me miraban otra vez...
+64.30-65.50 ya...
+65.50-67.48 ¿Eh?
+67.48-68.86 ¡Yukari!
+68.86-70.66 Malditas...
+70.66-77.40 Kirina, espera aquí.
+78.72-84.20 ¡Tan!
+84.20-88.12 ¡Tan!
+# S124C_0
+11.50-16.54 Tan... soy el cámara.
+17.94-23.35 ¿Estás bien?
+23.35-30.35 Mira que no tener los huevos en un momento así...
+38.06-39.58 Qué ridículo, ¿no?
+41.74-43.78 ¡Tan, aguanta!
+43.78-46.04 Ya no hay nada que hacer.
+48.55-50.55 Mm...
+50.55-57.55 A Kirina...
+60.60-62.56 cuídamela.
+62.56-69.46 ¡Tan!
+# S124F_0
+0.57-7.00 ¡Mayumi!
+8.14-13.28 ¡Mayumi!
+# S124G_0
+0.89-2.84 ¡Mika!
+# S124H_0
+0.52-7.00 ¡Eri!
+# S143F_0
+11.07-13.95 ¿Vendrán muchos periodistas?
+13.95-19.35 La superviviente de la\Ntragedia, en los magacines...
+22.55-23.81 ¿Será mi oportunidad para lanzarme?
+26.44-30.53 La serie de los lunes también dará\Nque hablar y subirá la audiencia.
+30.53-31.75 Ah...
+34.90-35.85 ¿Por qué?
+38.80-40.83 ¿Por qué tuvieron que morir todos?
+43.80-46.40 ¿Por qué?
+47.48-53.30 Si todos solo vivían lo\Nmejor que sabían, ¿por qué?
+66.94-69.54 Tengo que hacerme fuerte.
+70.80-73.70 Fuerte por todos ellos.
+76.02-76.82 Lo haré.
+77.82-79.20 Mírame, cámara.
+83.02-84.10 Voy a ser una actriz de verdad.
+# DD8_A1B
+3.45-4.96 En el próximo episodio...
+# S141A_6
+10.00-12.00 ¡Maldita sea!

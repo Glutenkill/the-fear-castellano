@@ -1,0 +1,1452 @@
+# DB7A2_A1
+1.34-3.80 Así que Yukari estaba bien.
+3.80-4.72 Menos mal.
+4.72-8.26 Por cierto, ¿y Eri y Mayumi?
+8.26-11.14 Deberían estar arriba, ve a buscarlas.
+# DB7A2_A2
+1.83-3.48 Si Eri está con ella, bien,
+4.60-8.50 pero Mayumi sola me preocupa.
+8.86-11.46 Mayumi, a diferencia de mí, es muy sensible,
+11.46-15.26 y parece que si nadie la anima se viene abajo.
+# DB7A2_A3
+1.37-3.46 No te preocupes por nosotras,
+4.03-5.58 corre a por Eri y Mayumi.
+# DB7A_A1A
+1.50-2.64 ¿Has encontrado a Yukari?
+2.64-4.56 No, todavía no.
+4.56-8.56 Cámara, tienes mala cara.
+9.02-9.56 ¡Ah, ya sé!
+16.46-17.26 Bébete esto.
+# DB7A_A1B
+0.32-1.60 Ah, gracias.
+3.35-7.16 Ten cuidado, cámara.
+# DB7A_A1C
+0.80-1.56 No hace falta.
+4.06-5.34 No, bébetelo.
+7.17-9.80 Venga, de un trago.
+9.80-12.68 Eso es.
+12.68-15.36 Pues ánimo, cámara.
+# DB7A_A2
+1.70-3.30 ¿Vas a dejar sola a Yukari?
+3.30-6.50 Yukari está muy débil.
+7.22-8.48 Ayúdala, cámara.
+# DB7A_A3
+1.14-3.78 ¿Hasta cuándo vas a estar dando vueltas por aquí?
+# DB7A_B1
+3.06-7.00 La oscuridad domina esta casa.
+11.13-11.68 Dios mío, la luz,
+12.95-15.00 la luz que nos guía,
+15.00-16.56 enciéndela para nosotros.
+# S116_0
+8.20-15.20 No está... el cadáver no está.
+25.39-26.57 Esta nota...
+27.78-30.15 es de Higuchi.
+32.72-34.17 Al principio era un montaje,
+34.97-36.63 y sin darse cuenta se convirtió\Nen un crimen de verdad,
+37.98-40.30 y encima la víctima acabó siendo él.
+41.75-44.10 ¿Mm? Yukari...
+44.53-47.16 ¡Yukari!
+49.66-50.95 ¿Qué le pasará?
+50.95-53.15 No será...
+54.28-55.08 No será...
+# S117A_1
+0.46-4.64 ¡Cámara, estás bien!
+4.95-5.96 Menos mal que estáis bien las dos.
+5.96-7.92 Por cierto, ¿y las otras dos?
+8.21-8.74 No lo sé.
+9.32-10.90 Después hubo otro temblor
+11.20-12.08 y parece que huyeron arriba.
+12.99-14.26 ¿Qué tal el desván?
+14.78-16.34 Higuchi estaba muerto.
+# S117A_2
+0.63-3.24 Y otra cosa: ¿sabéis dónde está Yukari?
+3.90-5.24 Ha desaparecido del dormitorio.
+5.63-7.50 No lo sé. ¿No está arriba?
+7.82-8.50 Ah...
+9.02-11.19 ¡Nada de «ah»! ¡Hay que buscarla!
+12.60-14.55 Vale. No salgáis ninguna de\Nlas dos de esta habitación.
+# S117A_3
+0.20-1.64 Parece que le ha pasado algo a Yukari.
+2.99-5.06 Yukari tiene que estar en el dormitorio, ¿no?
+5.60-6.28 Ve a mirar.
+6.28-7.02 Vale.
+7.83-9.90 No salgáis ninguna de las dos de esta habitación.
+# S117A_4
+3.28-3.84 ¿Y los demás?
+3.84-5.14 ¿Y Yukari?
+5.14-7.28 Yukari está bien.
+7.28-8.08 ¿Y Mayumi?
+8.08-9.08 ¿Y Eri?
+9.15-10.77 Todavía no las he encontrado.
+11.19-12.15 Ve a buscarlas.
+12.15-12.97 Vale.
+13.66-15.85 No salgáis ninguna de las dos de esta habitación.
+# DB7A2_B1
+1.03-2.52 Lo importante es que Yukari está bien.
+3.07-5.08 Eri y Mayumi también tienen que estar arriba.
+5.55-6.92 Échales una mano.
+# DB7A2__1
+1.66-2.82 Esto es una prueba.
+3.52-7.34 Pase lo que pase, no pierdas la fe en Dios.
+8.94-11.12 Así te salvarás, seguro.
+# DB7A_B2
+1.07-4.26 Yukari y las demás seguro\Nque andan perdidas arriba.
+5.08-9.16 Cámara, el único que puede ayudarlas eres tú.
+# DB7A_B3
+1.67-2.98 No hay nada que temer:
+3.38-4.62 a quien obra bien
+5.12-6.66 Dios
+6.66-7.74 no lo abandona.
+# DB81_A1
+0.00-7.00 Así que estabas aquí.
+12.11-13.40 Cámara...
+13.71-14.40 Yukari...
+14.40-21.40 Alguien
+22.05-23.81 me dio un golpe en la cabeza
+23.81-24.71 y
+24.71-27.61 perdí el conocimiento.
+28.03-30.21 Yo también lo sentí.
+30.21-33.10 Pensé que te había pasado algo mientras tanto.
+33.61-35.34 Era como si fuera a perder algo muy importante.
+36.19-37.24 Así me sentía.
+39.81-40.32 Tranquilo.
+40.32-41.94 Yo
+43.39-44.58 estaré siempre contigo.
+45.05-47.05 Gracias.
+# DB82_A1
+1.26-2.00 ¡Yukari!
+2.68-5.00 Yukari, ¿estás bien?
+6.97-8.00 ¿Cámara?
+8.29-9.24 Yukari...
+11.02-14.09 Eri, Eri...
+15.63-16.55 Parece que sobramos.
+19.85-26.85 Perdona.
+26.91-29.15 Alguien me dio un golpe en la cabeza
+30.11-31.80 y perdí el conocimiento.
+33.53-34.68 Lo sé. Yo también lo sentí.
+35.57-38.20 Pensé que te había pasado algo mientras tanto,
+39.36-41.20 y era como si fuera a perder algo muy importante.
+42.07-42.98 Así me sentía.
+43.45-45.51 Tranquilo.
+45.51-47.27 Yo
+49.10-50.35 estaré siempre contigo.
+50.35-51.69 Sí.
+# DB8A2_A1
+1.11-3.16 Ah, no te levantes, quédate así.
+4.85-8.30 Gracias. Entonces, me quedo.
+# DB8A2_A2
+0.76-2.12 ¿Ya estás bien?
+2.12-4.54 Sí. Mucho mejor.
+5.66-6.96 ¿Cómo decirlo?
+7.87-10.80 Es como si tu energía fluyera hacia mí.
+11.79-12.65 ¿Mi energía?
+12.65-13.43 Sí.
+14.63-15.71 Serán imaginaciones tuyas.
+16.95-17.49 Eso.
+18.55-20.57 Por eso digo que imaginaciones.
+22.69-26.45 Tu energía, imaginaciones.
+# DB8A2_A3
+0.67-3.00 He vuelto.
+3.99-6.00 ¿No encuentras a las otras?
+6.80-8.34 ¿No tienes que buscarlas?
+8.62-12.27 Mientras las buscaba, me preocupaba por ti.
+13.94-14.75 Yo estoy bien.
+16.21-17.59 Así que encuéntralas rápido.
+# DB8A2_A4
+2.70-6.22 No te preocupes por mí, ve rápido a por las demás.
+# DB9_A1A
+0.00-7.00 «Cuando suene la trompeta del séptimo ángel,
+15.21-16.91 tal como lo anunció a sus siervos,
+17.42-20.09 los profetas,
+20.93-23.40 se cumplirá el misterio de Dios».
+24.23-25.26 ¿Qué significará?
+# DB9_B1
+0.00-7.00 Esto está en ruso.
+10.09-11.90 Todo son nombres de personas.
+12.88-16.28 Es el árbol genealógico de una\Nfamilia noble, los Higuchinski.
+# DB9_C1
+0.00-7.00 Dice que es sobre los ángeles olímpicos.
+11.00-11.94 Nunca lo había oído.
+14.33-16.39 Los ángeles olímpicos
+17.16-21.35 aparecen en un grimorio medieval.
+22.25-25.59 Aratron, Bethor, Phaleg,
+26.20-31.06 Och, Haggith, Ophiel y Phul.
+31.06-35.50 Todos son nombres de ángeles.
+35.50-37.00 Aratron...
+37.00-38.12 Belor...
+38.12-40.38 Bethor.
+40.38-43.92 Como tienen su origen en los dioses
+43.92-46.38 del Olimpo de la antigua Grecia,
+46.38-49.25 se les llama ángeles olímpicos,
+49.60-53.17 y estos ángeles que rigen los siete planetas
+54.25-60.17 eran importantes para los ocultistas\Ny alquimistas medievales.
+# DB9_E1
+0.00-7.00 Esto está en inglés.
+10.42-14.35 Hay muchas palabras difíciles\Ny no sé traducirlo bien,
+14.35-16.45 pero te traduzco lo que entienda.
+16.45-18.11 Me salvas.
+# DB9_F1
+0.38-7.00 ¿Qué será? Déjame leerlo.
+9.10-12.94 «Traer la salvación a los ángeles caídos,
+12.94-17.04 traer la vida a los ángeles que deben morir.
+17.70-21.35 Éxito en el desarrollo del elixir.
+21.35-27.45 El elixir, con el proyector...».
+27.45-30.70 Perdona, hay muchas palabras difíciles
+31.13-32.86 y a partir de aquí está borroso y no se lee.
+35.30-39.86 ¿Usar un medicamento como\Narma? No tiene mucho sentido.
+# S117B_B1
+1.35-7.44 Oye, ¿no tienes que buscar a Yukari?\NEstará en algún sitio de arriba.
+# S117B_B2
+1.04-2.36 Hay que buscar a Yukari.
+# S117B_B3
+1.32-2.70 No abandones a Yukari.
+# S117C_0
+0.79-7.22 El cadáver de Matsumura que estaba\Naquí también ha desaparecido.
+11.13-12.55 ¿Por qué?
+# S118A_A1
+3.05-3.90 Muchas gracias.
+3.90-9.02 Estando lejos de ti, yo...
+9.02-10.02 ¿Eh?
+11.70-13.63 No, nada.
+14.40-17.03 Solo quería darte las gracias.
+17.93-19.13 Ten cuidado.
+19.47-21.87 La tragedia aún no ha terminado.
+24.79-28.72 Yukari, estás empapada en sudor.
+28.72-30.32 Habría que secarle el cuerpo.
+30.68-33.34 Eso lo hacemos nosotras.
+33.92-36.60 Eso, cámara, tú date la vuelta.
+38.47-41.91 ¡Ah...!
+# S118A_A2
+0.43-1.46 Ya lo sé.
+2.63-6.08 ¡Uy, Yukari tiene más pecho de lo que parece!
+6.08-7.50 Es verdad.
+# S118A_A3
+0.74-1.88 No, ya lo hago yo.
+1.88-5.66 ¡No! Cámara, tú mira para allá.
+5.66-8.80 Eso, ni se te ocurra mirar.
+12.33-14.58 Ay, cámara, qué guarro eres.
+14.58-16.94 Las chicas te van a odiar.
+# S118A_A4
+0.00-2.00 ¿Mm?
+3.43-9.89 ¿Qué ha sido ese ruido? Viene de\Nalgún sitio de arriba. Vamos a mirar.
+# S118A_B0
+2.88-3.68 Muchas gracias.
+3.68-8.86 Estando lejos de ti, yo...
+8.86-9.86 ¿Eh?
+11.80-18.04 No, nada. Solo quería darte las gracias.
+18.04-23.22 Ten cuidado. La tragedia aún no ha terminado.
+# S119_1
+1.55-2.32 ¡Cámara!
+2.94-3.96 ¡Estás bien!
+4.84-6.66 Menos mal que tú también estás bien.
+7.56-8.06 De verdad.
+7.96-11.80 Por cierto, ¿qué hacéis aquí?
+12.27-14.34 Después hubo de repente un temblor enorme
+14.62-16.08 y huimos arriba.
+16.92-18.08 ¿Y las otras dos?
+18.08-20.42 Ni idea.
+22.15-24.40 Más importante, ¿qué tal el desván?
+24.40-25.02 Ah...
+25.69-26.70 A Higuchi...
+26.70-27.68 lo han matado.
+31.40-33.70 Por cierto, ¿qué estás leyendo?
+35.17-36.22 Lo que decía Natsuki:
+36.61-39.80 el Apocalipsis de San Juan.
+40.49-45.80 «Cuando suene la trompeta del séptimo ángel,
+46.20-50.80 tal como lo anunció a sus siervos, los profetas,
+51.66-54.80 se cumplirá el misterio de Dios».
+55.61-56.60 El siguiente es el sexto.
+57.81-58.68 Ah, perdona,
+58.68-60.54 ¿me lees lo del sexto ángel?
+65.18-69.95 «La voz dijo al sexto ángel,\Nque tenía la trompeta:
+71.49-74.93 Desata a los cuatro ángeles
+75.65-79.09 que están atados junto al gran río Éufrates».
+80.51-82.63 Cuatro ángeles...
+# S119_2
+0.00-4.72 ¿Qué ha sido ese ruido? Viene\Nde algún sitio de arriba.
+5.08-7.30 Puede que haya alguien. Vamos a mirar.
+# S119_3
+0.71-8.18 Por cierto, ¿sabéis dónde está Yukari? ¿No estaba en el dormitorio?\NNo, no estaba.
+8.18-13.36 No puede ser. Vamos a mirar otra vez.
+# S119_4
+0.69-3.00 Por cierto, ¿sabéis dónde está Yukari?
+3.00-5.00 ¿No estaba en el dormitorio?
+5.72-7.00 Ah, todavía no he ido.
+7.76-11.96 ¡Hay que ver! ¡Pues vamos al dormitorio!
+# DB8A1_A1
+4.59-6.16 Está profundamente dormida.
+6.86-9.32 Es verdad, y tiene mejor cara de lo que pensaba.
+13.27-14.51 No la despiertes, ¿eh?
+15.02-15.82 Ya lo sé.
+# DB8A1_A2
+4.67-6.22 Qué cara de felicidad duerme.
+6.69-10.60 Claro, en esta situación es mejor estar dormida.
+10.60-13.28 Si estás despierta, solo te da el bajón.
+15.20-20.20 ¿Y si le vendo esta foto a una revista?
+20.20-22.06 ¡Oye, para!
+# DB8A1_A3
+0.00-7.00 Me hubiera gustado hablar más con Yukari.
+8.32-12.08 Oye, oye, no hables en pasado. ¡En pasado no!
+12.08-14.32 Tendremos tiempo de sobra para hablar.
+14.40-16.56 Pero quién sabe cuándo\Ncoincidiremos en un trabajo.
+16.88-21.14 Trabajo o no, en los interrogatorios\No en el juicio nos veremos sí o sí.
+21.57-22.40 ¿Verdad?
+22.40-23.62 Ah...
+24.15-25.15 Es verdad.
+# DB8A1_A4
+0.00-7.00 Dejémosla dormir tranquila.
+# DC0B_A1
+0.00-7.00 Sigue dormida.
+8.10-11.16 No la molestemos.
+# DC0B_A2
+0.00-2.00 Yukari...
+4.40-8.00 Igual Yukari es más dura de lo que parece.
+8.00-12.98 Qué envidia, poder dormir en una situación así.
+# DC0B_A3
+4.52-6.32 Buenas noches.
+6.32-11.16 Que tengas dulces sueños.
+# DC0C_A1
+0.70-7.00 Aya, te vengaremos, te lo juro.
+# DC0C_A2
+3.34-7.00 Descansa en paz, Aya.
+8.39-10.88 Nunca te olvidaré.
+# DC0C_A3
+0.00-6.96 Ya basta, ¿no?
+6.96-10.70 A mí también me duele.
+# DC0_B1
+2.91-4.86 Me duele la cintura y no me puedo mover.
+# DC0_B2
+2.13-3.20 Espera un poco.
+3.82-5.44 Déjame estar sentada aquí un rato más.
+# DC0_B3
+0.74-2.00 ¡Ay, ay, ay!
+# DC0_C1
+1.47-3.86 Quiero salir ya de aquí.
+4.36-6.56 Eri, intenta levantarte como sea.
+7.87-10.18 No me pidas imposibles.
+# DC0_C2
+3.28-5.76 ¿De verdad es ella?
+# DC0_C3
+2.59-4.96 ¿Llevaría algo encima la ayudante?
+# DC1_A1
+1.90-4.28 Sé inglés y ruso.
+# S117B_A1
+1.10-5.24 Oye, oye, oye, ¿adónde vas? Hay que\Naveriguar qué ha sido ese ruido.
+# S117B_A2
+1.09-3.60 El ruido de antes... seguro que aún hay alguien.
+# S117B_A3
+1.25-4.84 Igual es Ryoko.
+# S120A_0
+1.15-3.84 Oye, ahora que hemos encontrado una llave nueva,
+3.84-5.84 miremos más por arriba.
+6.27-7.52 Igual descubrimos algo.
+# S120_0
+3.06-7.00 El ruido de antes era este zapato.
+8.80-12.50 ¿Qué?
+14.20-14.90 Una rata.
+14.90-16.90 ¡Una rata!
+16.90-18.90 ¿Mm?
+40.25-42.25 ¡Aya!
+# S120_A1
+0.60-1.78 Venga, vamos.
+1.78-6.86 Lo siento. No me puedo levantar.
+# S120_A2
+0.28-1.10 Cámara,
+1.10-3.76 ¿vas a dejar aquí a Eri?
+# S120_B0
+0.00-7.00 Gracias.
+8.30-9.82 ¿Y la cintura?
+10.45-14.13 Bien, más o menos.
+14.13-19.75 Cámara, salgamos de aquí ya.
+# S122_A1
+8.76-15.00 Se acabó.
+18.30-19.50 Han matado hasta a Ryoko.
+19.50-22.22 ¡Nosotras también vamos a morir!
+22.57-24.46 ¡Espera!
+24.46-25.64 ¿Qué?
+25.91-28.84 Esto es el sexto asesinato, ¿no?
+30.53-34.51 Entonces falta uno. Hasta que no muera uno más,
+34.51-36.53 no se acaban los asesinatos del Apocalipsis.
+37.00-39.17 ¿Es eso?
+# S122_A2
+0.00-1.72 Sí, puede ser.
+2.03-5.52 ¡No puede ser! ¿Y quién va a ser ese uno?
+5.52-8.08 ¡Oye! ¿Por qué dices esas cosas?
+8.08-9.20 Es que...
+9.71-12.16 Es la verdad, ¿no?
+# S122_A3
+0.48-4.04 No. No voy a dejar que vuelva a pasar algo así.
+6.50-8.14 ¿De verdad?
+8.90-10.27 De verdad.
+10.27-11.73 Si es verdad...
+15.04-15.54 gracias.
+15.53-18.79 Pero ¿esto se acaba de verdad aquí?
+# S122_A4
+0.54-2.98 Sí, se acaba.
+4.72-6.06 Yo no lo creo.
+# S122_A5
+0.54-4.26 No, no me parece que se haya acabado.
+5.47-7.22 La verdad es que yo pienso lo mismo.
+# DC1A1__1
+1.18-1.76 Eri...
+1.76-5.42 Tengo miedo.
+6.38-8.30 Tengo miedo.
+9.48-10.52 Ya sé que tienes miedo.
+10.52-12.58 Pero ya pasó.
+13.14-14.20 Estoy yo aquí.
+17.02-17.98 Cámara...
+17.98-18.70 Eri...
+19.03-24.08 Perdona.
+24.08-26.02 Déjame llorar ahora.
+# DC1D_A1A
+2.25-3.28 Eri...
+3.28-7.20 ¿Estará bien Mayumi?
+7.20-8.20 Eri, por lo menos,
+8.20-11.04 tiene la cabeza bien puesta,
+11.38-13.73 pero Mayumi ya sabes cómo es, ¿no?
+# DC1D_A1B
+0.50-2.22 Sí, lo entiendo.
+3.11-5.96 Siempre la tengo pegada como una lapa
+6.41-8.34 y me parecía una pesada,
+9.82-13.14 pero en una situación así me empieza a preocupar.
+14.56-18.50 Mika, eres buena persona.
+19.44-22.30 ¿Qué pasa?
+22.62-24.84 Es que nunca me habían dicho eso
+25.62-27.66 y no sé cómo reaccionar.
+27.66-29.48 Qué apuro.
+# DC1D_A1C
+0.60-3.40 Mayumi también tiene la cabeza en su sitio.
+4.29-7.78 ¿Tú crees? Igual me preocupo demasiado.
+# DC1D_A2
+1.62-4.12 Mayumi me preocupa, pero Eri también.
+4.12-7.92 Eri estará bien, tiene la cabeza en su sitio.
+9.10-11.84 Pero, mira, aunque no lo parezca, es miedica.
+12.32-14.30 Las pelis de terror no las aguanta nada.
+14.96-15.51 Vaya.
+15.51-20.13 Igual la eligieron justo por\Nese contraste con su aspecto.
+# DC1D_A3
+2.10-3.96 ¿Estás bien?
+3.96-8.74 No, es que si llego a saber que pasaría esto,
+9.16-11.46 habría limpiado mi cuarto antes de venir.
+11.46-13.70 ¿Y eso a qué viene ahora?
+15.01-15.78 ¿A qué vendrá?
+16.78-17.84 Ni yo lo sé.
+# DC1D_A4
+4.28-5.08 Estoy cansada.
+# DC1D_B1
+0.57-2.76 ¿Estudiando incluso ahora?
+4.20-6.86 Perdona, no me hables ahora.
+7.54-8.34 Me cortas el estudio.
+# DC1D_B2
+0.76-2.60 ¿Te molesta que te hable?
+4.14-5.62 Si ya lo sabes, no preguntes.
+# DC1D_B3A
+0.53-2.30 No es momento de ponerse a estudiar.
+2.95-5.12 ¿Qué? Llevas un rato dando la lata.
+5.12-8.90 No te enfades, solo quiero comentarte una cosa.
+8.90-12.10 Seguro que es lo de a quién\Nmatarán ahora o algo así.
+# DC1D_B3B
+0.53-1.03 Bueno...
+0.96-3.12 Oye, cámara,
+3.72-7.16 ¿a que en el fondo estás disfrutando\Nde lo lindo con todo esto?
+7.16-7.66 ¿Eh?
+8.27-9.82 Hay gente así, ¿verdad?
+10.44-14.34 Gente con un interés enfermizo por cuántos\Nmueren en un accidente de avión o un terremoto.
+14.34-14.84 ¿Eh?
+15.47-17.40 Así que tú también eres de esos.
+17.40-18.38 No, eso no...
+18.38-21.66 Disfrutas viendo morir a la gente.
+22.05-24.80 Te mueres por saber a quién van a\Nmatar ahora y de qué forma tan cruel.
+25.11-25.90 Mucho interés.
+27.22-28.11 No sirve de nada que lo niegues.
+28.40-29.61 Yo ya lo sé.
+# DC1D_B3C
+0.54-1.28 ¡Qué va!
+2.16-2.94 ¿Tú crees?
+3.54-7.42 Pues a mí me parece que estás\Ndisfrutando con todo esto.
+8.07-8.98 Qué cosas más feas dices.
+8.98-10.10 ¿Sí?
+11.83-12.93 Entonces, perdona.
+15.95-17.33 Bueno, vuelvo a estudiar.
+18.28-20.93 No me vuelvas a hablar, ¿vale?
+# DC1E1_A2
+1.48-3.06 Un consejo de Yukari:
+3.87-6.10 actúa con muchísimo cuidado.
+7.30-10.56 Y nunca está de más reunir información,
+11.41-13.44 así que escucha bien lo que te cuentan los demás.
+# DC1E1_A3
+1.32-5.78 En fin, si tienes cuidado,\Ncreo que no pasará nada grave.
+# DC1E1__1
+0.00-3.16 ¿Quién es?
+3.16-6.44 ¿Qué pasa? ¿Quién había?
+10.55-17.55 ¿Un fantasma?
+24.30-25.22 Puede ser.
+25.22-30.34 Igual son los espíritus de los\Nque murieron en aquel crimen.
+31.37-33.22 ¿Ves fantasmas a menudo?
+34.68-36.15 A veces.
+36.66-39.15 ¿Un fantasma puede matar a alguien?
+39.42-41.15 Aunque no lo haga con sus propias manos,
+41.15-44.15 si se mete en alguien y lo controla...
+45.44-46.70 Meterse en alguien...
+47.39-48.80 yo también sé hacerlo.
+50.57-51.12 ¿No estarás pensando
+52.43-53.23 en mí?
+# DC1E1__2
+0.00-1.66 N-no...
+1.66-5.96 Ya me pasó una vez.
+8.14-9.70 En primaria,
+10.07-13.18 una niña que me hacía bullying\Ntuvo un accidente de tráfico.
+14.82-17.80 Por suerte solo se hizo heridas leves,
+18.79-22.74 pero esa niña fue contando a todo el mundo
+23.55-25.40 que me había vengado con mis poderes.
+27.42-30.00 Que no sabían lo que les podía hacer,
+31.46-33.36 que no se acercaran al monstruo.
+35.73-36.34 Y desde entonces
+36.34-39.10 toda la clase me ignoró.
+40.58-41.80 No me malinterpretes.
+41.80-45.04 ¿Cómo voy a sospechar de ti?
+45.04-46.68 ¿Sí?
+46.68-47.74 Entonces, bien.
+# DC1E1__3
+0.93-3.60 No me malinterpretes, no sospecho de ti.
+# DC1E1__4
+1.50-5.22 Sea como sea, tengo la sensación\Nde que va a pasar algo mucho peor.
+6.17-8.94 Cámara, ten muchísimo cuidado.
+# DC1_BA1
+2.24-5.40 Aquí parece que hay un montón\Nde libros y documentos.
+6.24-7.64 Aunque leerlos va a costar.
+# DC1_BB1
+2.22-2.86 Se acabó.
+2.86-6.38 No vamos a salir vivas de aquí.
+# DC1_CB1
+0.28-2.84 Ruso... ¿Lo entiendes?
+2.84-3.64 Sí.
+3.64-10.20 Parece un diario.
+11.71-16.72 «Russki posol Mijaíl Higuchinski».
+17.73-21.90 En la portada pone «embajador\Nruso Mijaíl Higuchinski».
+22.56-25.50 Parece el embajador ruso\Ndel que hablaba Matsumura.
+# DC1_CB2
+0.00-7.00 21 de septiembre de 1913.
+12.10-16.84 «Al romper el séptimo sello, se\Ncumplirá el misterio de Dios».
+# DC1_CB3
+0.00-7.00 23 de septiembre de 1913.
+12.10-13.70 «Es la hora de la siega.
+14.04-15.23 Que suenen las trompetas».
+# DC1_CB4
+0.00-7.00 24 de septiembre de 1913.
+10.27-12.28 «La copa de la ira de Dios
+13.03-14.81 hay que llenarla con sangre de sacrificio».
+# S121D_A0
+0.30-2.00 ¡Ah, cámara!
+2.87-4.00 Estás bien.
+4.00-6.00 ¿Estáis bien?
+6.00-8.00 ¿Y Tan?
+8.62-10.00 No lo sé. Aquí no está.
+10.00-12.00 ¿Eri y Mayumi están bien?
+12.00-14.00 Las encontré una vez,
+14.65-15.85 pero me separé de ellas otra vez.
+17.54-18.89 ¿Dónde estarán?
+20.40-21.71 Búscalas rápido.
+22.26-23.06 Sí.
+# S121D_B0
+0.49-4.08 ¿Estaba la Eri que viste antes?
+4.08-6.70 Es que me separé de ella otra vez.
+6.70-7.70 ¿Eh?
+9.71-10.66 ¿Dónde estará?
+10.66-12.86 Búscala rápido.
+13.45-14.25 Sí.
+# S122_B0
+0.00-5.44 Oye,
+7.09-8.40 ¿no huele raro?
+8.40-9.60 ¿Olor?
+11.71-15.74 ¡Huid!
+# DC1A1__2
+0.48-1.06 Tranquila.
+26.80-30.26 Eh... gracias.
+30.26-33.38 ¿Ya estás más tranquila?
+33.38-40.30 Menos mal. Todos creen que soy una chica dura,
+40.30-42.54 pero no lo soy.
+44.23-46.48 En realidad soy muy miedica.
+47.29-50.90 Pero reconocerlo es la verdadera fuerza.
+50.90-51.44 ¿Sí?
+51.44-54.50 Venga, vamos.
+# DC1A1__3
+11.26-17.20 Ánimo.
+17.46-20.14 Esta no eres tú, Eri.
+21.29-24.60 ¿Qué es eso de «la Eri de siempre»?
+25.63-27.42 No soy tan fuerte como todos creéis.
+27.42-31.00 No me juzguéis por vuestra cuenta.
+32.53-34.40 Perdona.
+44.93-50.60 Lo siento.
+57.85-58.60 Ya está.
+58.60-60.60 ¿Estás bien?
+63.09-66.60 Venga, vamos.
+# DC1A2__1
+0.43-6.50 Eri...
+8.40-10.00 Tengo miedo.
+11.21-14.00 Tengo miedo.
+15.74-21.00 Eri...
+23.69-29.00 Perdona.
+31.56-33.54 Déjame llorar ahora.
+# DC1A2__2
+0.48-1.84 Tranquila.
+1.84-2.84 ¿Eh?
+30.05-32.67 Gracias.
+32.67-34.97 Ya estoy más tranquila.
+34.97-36.77 Menos mal.
+36.77-38.65 Ya vuelves a ser la Eri de siempre.
+38.65-39.55 No.
+39.55-41.87 Soy muy miedica.
+42.51-45.05 Todos creen que soy dura, pero...
+45.49-46.85 Aun así eres admirable.
+47.36-48.81 Sabes reconocer tus debilidades.
+49.40-51.63 Esa es tu verdadera fuerza, Eri.
+51.99-52.49 ¿De verdad?
+53.69-55.57 Claro, seguro que sí.
+55.57-56.91 Ya veo.
+56.91-58.95 Venga,
+58.95-59.95 vamos.
+# DC1A2__3
+0.00-2.96 ¿Qué pasa? Esta no eres tú, Eri.
+3.34-5.80 Eso, vuelve a ser la Eri de siempre.
+6.89-8.38 ¿Qué es eso de «la Eri de siempre»?
+9.93-12.09 No soy tan fuerte como todos creéis.
+12.09-14.61 No me juzguéis por vuestra cuenta.
+32.82-38.45 Lo siento.
+43.86-46.45 Ya estoy más tranquila.
+46.45-48.45 ¿Ya... estás bien?
+52.98-53.78 Pues... ¿vamos?
+# DC1D1__1
+1.23-2.40 Por fin te encuentro.
+3.37-4.96 ¡No, no te acerques!
+5.55-6.44 Soy yo.
+10.98-12.46 Creía que eras el monstruo.
+16.89-19.30 Pero ya pasó, vamos juntos.
+20.42-22.48 No, no voy.
+23.27-26.78 ¿Cómo que no? Sola aquí es peligroso.
+28.66-31.87 Me da igual, prefiero morirme.
+33.24-34.23 ¿Qué dices?
+34.81-37.95 Alguien como yo no puede sobrevivir.
+38.41-44.77 Una de dos. Entre Mika y yo, muero\Nyo y se salva Mika. ¿A que sí?
+# DC1D1__2
+0.44-1.40 Puede que sí.
+2.76-4.12 Pues yo me voy.
+4.78-6.88 Tú te quedas aquí, ¿no, Mayumi?
+7.42-7.92 ¡Eh, no!
+8.83-10.29 Dijiste que no venías.
+10.72-12.15 Lo dije, pero...
+12.57-13.39 Entonces
+13.74-14.63 espabila.
+14.99-16.47 Quiero espabilar,
+16.75-18.79 como Mika o Eri,
+19.09-20.46 pero no puedo.
+20.46-21.90 ¡Claro que puedes!
+22.76-24.20 Cambia ahora mismo.
+24.20-25.18 ¿Vale?
+26.24-27.40 Vale, vale.
+27.67-29.50 Pero no me dejes aquí.
+30.74-33.42 Bien. Pues vamos juntos.
+# DC1D1__3
+0.49-5.48 Eso no es verdad. Vamos a sobrevivir todos.
+5.48-7.38 ¿Todos?
+7.38-12.55 Claro. ¿No te daría rabia que te mataran aquí?
+13.03-15.63 Te quedan muchas cosas por hacer, ¿no?
+15.63-18.39 Sí.
+18.95-21.39 Quiero tener un carácter firme,
+21.95-23.57 como Mika.
+24.18-26.39 Si consigo salir viva de aquí...
+26.76-29.34 No, si consigues no. Desde ahora.
+30.99-32.72 Ahora mismo.
+32.72-36.28 ¿Podré cambiar?
+36.93-39.90 Claro que sí. Confía en ti.
+39.90-44.52 Sí.
+44.52-46.38 Me esforzaré.
+47.17-48.24 Lo intentaré.
+48.24-48.90 Sí.
+48.90-50.02 Así me gusta.
+50.02-51.32 Venga, vamos.
+# DC1D2__1
+3.42-4.90 No... déjame así.
+4.90-8.40 Pensé que me...
+12.99-14.19 que eras el monstruo.
+17.41-19.85 Ya pasó, vamos juntas.
+19.85-23.09 No, no voy.
+23.45-27.21 ¿Cómo que no? Sola aquí es peligroso.
+27.21-28.75 Me da igual.
+29.59-30.75 Prefiero morirme.
+31.04-32.75 ¿Qué dices, Mayumi?
+32.75-34.75 Alguien como yo no puede sobrevivir.
+35.79-36.75 Una de dos.
+37.71-38.75 Entre Eri y yo,
+39.14-40.75 muero yo y se salva Eri.
+42.35-43.15 ¿A que sí?
+# DC1D2__2
+0.91-2.86 Ya lo sabía.
+3.66-5.30 ¿Qué dices, cámara?
+6.22-7.74 Mayumi, no es una o la otra.
+7.74-9.30 Vamos a sobrevivir todos.
+10.59-16.85 ¿Todos? Claro. ¿No te daría\Nrabia que te mataran aquí?
+16.85-19.50 Te quedan cosas por hacer, ¿no?
+19.50-22.32 Mi carácter...
+22.32-24.96 Quiero tenerlo firme,
+24.96-28.90 como Eri.
+29.27-31.92 Si consigo salir viva de aquí...
+31.92-33.86 No, si consigues no:
+33.86-35.96 desde ahora.
+36.29-37.34 Ahora.
+38.03-41.43 A partir de ahora... ¿podré cambiar?
+42.56-45.37 Claro que sí. Confía en ti.
+52.60-54.67 Sí, me esforzaré, lo intentaré.
+55.31-56.75 Eso es, así me gusta.
+56.75-57.99 Venga, vamos.
+# DC1D2__3
+0.34-1.76 Eso no es verdad.
+2.53-3.03 Pero...
+2.92-5.12 ¡Tonta!
+5.12-9.40 ¡Vamos a sobrevivir todas!
+11.82-14.02 Claro, ¿no te daría rabia
+14.02-17.38 que te mataran aquí?
+17.92-19.58 Te quedan cosas por hacer, ¿no?
+23.15-24.11 Mm... mi carácter...
+24.11-29.45 Quiero tenerlo firme, como Eri.
+29.74-31.90 Si consigo salir viva de aquí...
+32.84-35.90 No, si consigues no: desde ahora.
+38.14-39.90 ¿Ahora, a partir de ahora?
+39.90-42.90 ¿Podré cambiar?
+43.78-45.90 Claro que sí.
+46.25-48.08 Ten confianza en ti.
+48.08-55.08 Oh...
+56.70-57.31 Me esforzaré.
+58.03-59.09 Lo intentaré.
+60.63-61.43 Eso es, así me gusta.
+61.43-62.91 Venga, vamos.
+# DC1E2_A1
+3.55-4.36 Qué envidia.
+4.36-5.76 ¿De qué?
+6.99-10.10 Yo nunca me he desmayado de anemia,
+11.03-12.82 ni he estado ingresada.
+13.52-16.00 Siempre he soñado con ser\Nla chica guapa y enfermiza.
+# DC1E2_A2
+0.00-7.00 Yo a veces cuido de los demás,
+10.56-12.28 pero nadie cuida de mí.
+12.28-13.02 Yo...
+13.02-14.10 Yo...
+# DC1E3_A2
+0.00-6.94 Duerme, duerme.
+# DC1E3__1
+4.70-7.00 Oye, Yukari, ¿de verdad tienes poderes de médium?
+# DC1E3__2
+0.00-0.76 Sí.
+1.51-5.24 Entonces, ¿podrías adivinar
+5.24-7.80 dónde está el monstruo?
+8.46-10.20 Si pudiera, ya lo habría hecho.
+10.20-12.12 Ya.
+# DC1E3__3
+0.25-1.60 Creo que no.
+1.89-3.80 Vaya, qué pena.
+3.80-5.00 ¿El qué?
+5.00-6.70 Si los tuvieras,
+6.70-9.96 podrías adivinar dónde está el monstruo.
+9.96-11.84 Lo vi una vez en la tele:
+11.85-15.09 gente que encuentra al dueño\Nde un pañuelo o algo así.
+# DC1F1_A1
+2.88-8.11 Aya quería ser directora e ir a África\Na rodar documentales de animales.
+# DC1F1_A2
+0.00-6.48 Ojalá hubiera cumplido
+6.48-8.36 su sueño.
+# DC1F2_A2
+0.00-7.00 Descansa en paz, Aya.
+# DC2D_A1A
+1.58-5.40 Eso del Apocalipsis de «desata\Na los cuatro ángeles»...
+5.88-7.60 ¿qué querrá decir?
+8.40-10.64 ¿Que vendrán ángeles a salvarnos?
+# DC2D_A1B
+1.66-3.16 Eso es. Así que ten esperanza y aguanta.
+3.41-7.30 Sí. Pero ¿de dónde vendrán?
+8.43-10.84 Más importante: ve a buscar a Mika y a Natsuki.
+# DC2D_A1C
+0.49-7.50 Ojalá, pero si esos ángeles son ángeles\Ncaídos, o sea, monstruos sedientos de sangre...
+8.09-10.50 ¿saldrán cuatro monstruos más?
+10.50-11.55 O puede que...
+12.72-14.67 Entonces no tenemos salvación.
+14.99-16.33 Aun así, sobreviviremos.
+17.04-18.67 Tenemos que sobrevivir.
+18.67-21.39 Sí, vale.
+23.00-25.41 Más importante: ve a buscar a Mika y a Natsuki.
+# S121C_A1
+1.10-1.88 ¡Espera!
+1.88-3.28 Hay que buscar a Mayumi.
+3.28-4.63 Tiene que estar arriba.
+# S121C_A2
+1.18-2.96 Dejar sola a Mayumi es peligroso.
+# S121C_B1
+1.00-6.74 No, hay que buscar a Eri.\NAún tiene que estar arriba.
+# S121C_B2
+1.08-4.94 ¿Dónde está Eri?
+# S122A_2
+2.64-5.16 Ah, eras tú, cámara.
+5.16-5.92 Tan...
+5.92-8.16 ¿Qué pasa?
+9.07-12.16 Dentro están Eri y Mayumi, cuídalas.
+12.68-15.38 Yo bajo a buscar a Mika y a Natsuki.
+15.83-17.20 Entendido.
+17.72-19.04 Ten cuidado.
+# S122_1
+2.85-4.82 ¡Eri! ¡Habéis vuelto!
+4.82-7.48 ¿Dónde estabais?
+7.48-8.94 Estábamos preocupadas.
+8.94-10.96 Estábamos arriba, pero hemos vuelto,
+10.96-11.72 con Mika.
+11.99-14.70 Pensaba que seguíais arriba.
+14.70-16.96 - Sí, menos mal.\NQué alivio.
+16.96-19.50 - Qué miedo he pasado.\NOye, cámara.
+22.02-22.90 Oye,
+23.17-26.00 ¿ha pasado algo?
+26.00-31.70 Han matado a Ryoko.
+31.70-36.60 ¿A Ryoko? No me lo creo. ¿Quién ha sido?
+37.35-39.42 Yo solo quiero volver viva.
+39.42-41.10 Volveremos.
+42.60-44.20 Mika, volveremos.
+44.20-46.20 Mayumi...
+47.14-48.18 Creamos que volveremos.
+48.18-49.34 ¿Vale?
+49.34-51.48 Sí.
+51.48-58.32 Oye...
+62.94-64.75 este olor...
+66.92-67.55 viene del sótano.
+67.55-68.97 ¡No será...!
+77.80-79.80 ¡Todos! ¡No os separéis!
+79.80-82.80 ¡Mika!
+82.80-85.80 ¡Corred!
+85.80-87.80 ¡Nos vamos a dispersar!
+87.80-89.80 ¡Peligro!
+93.41-97.40 Cámara, ¿qué hacemos? Aquí es peligroso.
+97.40-102.55 ¡Eso! Subamos arriba, seguidme.
+102.55-109.55 A la sala de maquillaje.
+114.35-121.35 Esperad aquí.
+# DC2D_A2
+1.29-3.98 Hay que salvar a Mika y a Natsuki.
+# DC2D_A3
+0.29-1.58 Las van a matar a las dos.
+# DC2D_B1
+0.76-2.54 Si no las encuentras, no habrá perdón.
+3.05-4.50 Que sus vidas están en peligro.
+# DC2D_B2
+0.87-2.36 Salva a Natsuki y a Mika.
+# DC2D_B3
+0.00-1.71 Si te entretienes, las dos...
+# DC2D_C1
+0.40-2.59 Si no las buscas ya, es peligroso de verdad.
+# DC2D_C2
+0.91-3.00 Busca rápido a Natsuki y a Mika.
+# DC2D_C3
+0.61-2.12 El monstruo también está abajo, ¿no?
+# DC2D_C4
+2.62-4.10 ¿Y si se mueren las dos?
+# DC2E_A1A
+1.13-3.98 Cámara, tú puedes salvarlas.
+# DC2E_A1B
+0.85-1.90 Claro que sí.
+1.90-3.30 Bien.
+3.30-6.60 Pero está bien la confianza,
+6.60-9.16 solo ten cuidado con los errores tontos.
+# DC2E_A1C
+1.01-3.62 No sé, no estoy muy seguro.
+3.93-7.90 Pero hasta ahora has salvado a todas, ¿no?
+9.34-10.14 Ten confianza.
+# DC2E_A2A
+1.04-1.54 ¿Qué?
+1.50-5.30 No es momento de quedarse aquí de charla.
+6.93-9.52 Esto ya está, ¿por qué no buscas abajo?
+# DC2E_A2B
+0.00-0.98 Sí.
+2.47-5.42 Seguro que las dos te están esperando.
+# DC2E_A2C
+0.00-1.34 Luego, ¿no?
+2.00-5.04 No, date prisa o las dos estarán en peligro.
+# DC2E_A3A
+0.00-1.00 ¿Otra vez?
+1.00-4.26 ¿Qué pretendes?
+5.69-7.12 ¿No piensas salvarlas?
+# DC2E_A3B
+0.78-2.22 Esas dos me dan igual.
+2.22-3.70 ¿Cómo que te dan igual?
+4.75-7.38 Cámara, ¿eres de esos?
+8.23-8.86 Pues sí.
+10.55-11.32 Qué horror.
+12.10-13.38 Puedes despreciarme si quieres.
+18.10-18.60 Mentira, ¿no? Es mentira, ¿verdad?
+18.55-20.85 No es mentira.
+21.49-21.99 Sí, sí.
+22.97-25.60 Vale, pero ve abajo ya.
+26.21-27.34 Que va en serio.
+28.96-29.84 Cámara,
+31.76-32.56 confío en ti.
+# DC2E_A3C
+1.13-4.24 Pienso hacerlo, pero me preocupas tú.
+5.00-10.38 Si te preocupas, mejor preocúpate\Npor Mika y Natsuki, no por mí.
+# DC2E_A4
+1.19-2.92 ¿Algo más?
+2.92-7.22 Estoy cansada, voy a descansar.
+# DC3D_A1
+0.46-0.96 ¿Qué tal?
+0.90-3.34 Bien.
+3.34-6.46 Ah, eso...
+6.46-7.62 ¿Esto?
+7.62-10.12 Me lo dio Mika.
+10.92-11.78 Dijo que me daría fuerzas.
+11.78-13.12 Ya veo.
+13.12-14.80 Qué bien.
+15.26-16.06 Sí.
+# S122B_A0
+0.00-4.44 ¡Mika!
+6.03-11.28 ¡Mika!
+14.07-16.40 ¡Ayúdame, mamá!
+16.91-19.40 ¡Mika no hará nada malo!
+19.40-22.40 ¡Seré buena!
+23.53-26.10 ¡Despierta!
+26.10-31.34 ¿Quién eres?
+31.34-34.94 Soy yo, ¿me reconoces?
+36.09-40.44 Cámara...
+40.44-41.10 Cámara...
+42.10-42.72 Ya pasó.
+43.58-45.62 Nadie te va a regañar.
+47.71-50.40 Lo dices, pero luego me vas a castigar, ¿a que sí?
+50.87-52.40 No te miento.
+52.40-54.40 Créeme.
+54.40-61.40 Venga, vamos.
+63.79-65.16 Es mejor estar con los demás.
+# S122B_B0
+0.00-6.82 ¡Mika!
+8.30-10.36 ¡Ayúdame, mamá!
+10.36-12.92 ¡Mika no hará nada malo!
+13.33-14.46 ¡Seré buena!
+14.46-17.40 ¡Mika, despierta!
+20.12-20.70 Soy yo.
+20.70-22.02 ¿Me reconoces?
+22.02-28.40 Natsuki...
+28.40-31.40 Soy yo.
+31.40-34.40 Cámara...
+34.77-36.40 Ya pasó.
+36.40-40.35 Nadie te va a regañar, Mika.
+40.61-42.91 ¡Lo dices, pero en realidad me vas a castigar!
+42.91-44.91 ¡Que no!
+44.91-49.45 Aquí todos estamos de tu parte, Mika.
+51.91-53.15 Pues claro que es verdad.
+53.15-60.15 Venga, vamos con los demás.
+# S122C_A0
+3.70-5.86 «Las naciones se enfurecieron,
+5.86-10.10 pero ha llegado tu ira».
+10.81-13.62 Natsuki, ¿estás bien?
+13.96-18.65 «Ha llegado el momento de destruir\Na los que destruyen la tierra».
+19.13-24.65 Natsuki... Se acabó, nos van a juzgar.
+24.65-28.80 Se acerca la hora de la destrucción.
+28.80-32.62 Despierta. Tu Dios, Natsuki,
+32.62-39.62 no diría que está bien rendirse\Na la vida tan fácilmente.
+40.45-46.45 Perdón.
+46.45-48.95 Yo...
+48.95-55.45 Sí.
+55.70-59.41 Venga, vamos con los demás.
+59.41-61.85 ¿Vale?
+63.75-65.63 Mm.
+65.63-69.01 Mm.
+# S122C_B0
+0.00-6.30 Natsuki...
+8.20-9.80 «Las naciones se enfurecieron,
+11.43-13.51 pero ha llegado tu ira».
+14.70-15.91 Natsuki, despierta.
+15.91-19.45 «Y el tiempo de juzgar a los\Nmuertos, y de recompensar
+21.53-22.81 a tus siervos,
+23.96-24.73 los profetas,
+24.73-26.55 a los santos,
+28.84-29.73 a los pequeños
+29.90-36.90 y a los grandes que temen tu nombre,
+38.15-41.67 y de destruir a los que destruyen la tierra».
+42.54-43.69 Natsuki...
+43.69-44.43 Se acabó.
+44.43-46.43 Nos van a juzgar.
+46.43-49.35 Se acerca la hora de la destrucción.
+53.23-53.75 Despierta.
+53.75-56.87 El Dios en el que crees, Natsuki,
+57.61-58.85 ¿dice que está bien rendirse a la vida
+58.85-60.07 tan fácilmente?
+61.28-62.35 ¡Despierta!
+62.35-69.35 Perdón.
+69.37-71.29 Yo...
+71.29-71.85 Yo...
+72.90-74.05 Vamos con los demás.
+# S122F_A1
+1.87-3.30 Hay que buscar a Mika.
+# S122F_A2
+1.40-2.30 ¿Adónde vas?
+2.57-3.40 ¿Y Mika?
+# S122F_B1
+1.90-3.86 Busquemos a Natsuki.
+# S122F_B2
+1.98-3.38 Me preocupa Natsuki.
+3.81-4.61 Busquémosla.
+# S123_0
+1.71-7.00 Menos mal que las dos están bien.
+11.74-14.20 Bueno, voy a traer algo de beber.
+15.02-16.16 ¿Eh? ¿Solo estarás bien?
+16.84-20.50 Tranquilas. Además, hay algo\Nque me tiene mosqueado.
+23.54-25.65 Tan es un poco raro, ¿no?
+26.00-27.51 Me preocupa un poco.
+28.62-30.49 Pues yo voy también a ver qué hace.
+30.94-32.25 Vosotras no os mováis de aquí.
+# DC3D_A2A
+1.91-4.06 Tengo que darte las gracias, cámara.
+4.71-5.34 ¿Las gracias?
+6.35-9.84 Me dijiste que si quería cambiar,
+10.13-11.49 podía hacerlo ya mismo, ¿no?
+11.60-12.30 Sí.
+12.30-14.28 Igual son imaginaciones mías,
+14.28-16.74 pero siento que he cambiado.
+17.44-18.86 ¿Tú qué ves, cámara?
+# DC3D_A2B
+0.42-1.22 Es verdad.
+1.54-4.60 ¿De verdad? Si es así, Mayumi se alegra mucho.
+4.60-6.78 Gracias, cámara.
+7.27-8.38 Es gracias a ti.
+# DC3D_A2C
+0.50-2.02 No lo parece.
+4.56-5.16 Ya, todavía me falta.
+5.98-8.32 Pero me esforzaré. Voy a cambiar, seguro.
+# DC3D_A3A
+1.31-4.14 Los programas de variedades están\Nbien, pero las series también, ¿no?
+4.65-5.34 ¿Quieres hacer series?
+5.82-10.76 Sí. En variedades puedes salir tal\Ncual eres, pero la gente cambia, ¿no?
+11.84-14.21 Lo que pinchaba se vuelve redondo, y esas cosas.
+15.27-17.69 En vez de hacer de mi yo de antes en variedades,
+17.69-20.81 es más divertido hacer de\Notra persona en una serie.
+# DC3D_A3B
+0.00-0.80 Sí.
+0.80-2.66 Y también teatro.
+3.01-3.80 Es verdad.
+3.80-5.58 ¡Venga, a por ello!
+# DC3D_A3C
+0.47-4.26 ¿Tú crees? ¿No es mejor la Mayumi de siempre?
+5.33-8.26 Sí, pensándolo bien, puede ser.
+# DC3D_A4
+1.45-2.70 Sea como sea, hay que esforzarse.
+3.49-5.78 Y para eso, primero hay que sobrevivir.
+# DC3D_B_1
+1.59-2.86 ¿Qué?
+2.86-6.38 ¿Quieres saber un secreto?
+# DC3D_B_2
+0.00-0.86 Sí.
+1.81-2.62 Es secreto.
+# DC3D_B_3
+0.46-1.12 No hace falta.
+1.93-2.73 Vaya.
+# DC3D_B_4
+0.31-2.54 Vale, te lo cuento.
+3.84-6.24 La verdad es que tenía un sueño.
+6.64-8.50 Igual es un sueño absurdo:
+10.28-11.18 ser «idol»
+11.45-13.25 en Estados Unidos, allí mismo.
+13.25-14.83 Qué sueño tan grande.
+14.83-15.95 «Idols» hay
+15.95-17.97 a montones.
+17.97-19.01 Y entre todas ellas,
+19.01-20.97 lo que puede hacer Eri es
+20.97-23.00 el inglés, ¿no?
+23.00-26.00 Ya hay unas cuantas «idols» que hablan inglés,
+26.75-29.96 pero todavía no hay ninguna japonesa\Ntriunfando en Estados Unidos.
+29.96-33.16 Entonces pensé: Eri será la primera.
+33.16-34.34 Eso es lo que pensé.
+# DC3D_CA1
+4.84-5.64 ¿Qué pasa?
+# DC3D_CA2
+4.59-5.54 ¿Qué pasa?
+5.84-7.00 Mmm, ¿y si te lo digo?
+7.00-9.06 ¿El qué?
+10.43-11.23 Mejor no.
+# DC3D_CA3
+0.00-6.44 ¿Qué pasa?
+6.96-9.50 Mmm, ¿y si te lo digo?
+9.50-10.50 ¿El qué?
+12.21-13.50 No sé, no sé...
+13.50-16.50 ¿Pero el qué?
+17.92-18.72 Mejor no, lo dejo.
+# DC3D_C_1
+0.00-6.24 ¿Qué pasa?
+6.24-11.72 Pues verás...
+15.23-17.83 me gustas, cámara.
+17.83-18.93 ¿Mm?
+18.93-24.71 ¿Y yo te gusto a ti?
+# DC3D_C_2
+1.07-4.22 Tú también me gustas, Mika.
+4.22-7.16 ¿De verdad? ¡Qué ilusión!
+9.06-9.56 Pero ¿por qué?
+12.36-17.24 Porque contigo puedo ser yo misma.
+17.24-20.75 No hace falta que seamos novios,
+21.04-24.27 solo quiero que de vez en\Ncuando nos veamos y hablemos.
+25.86-28.09 Vaya, entonces no somos novios.
+29.03-32.05 Pero puede que lleguemos a serlo.
+33.84-35.57 Algún día, quién sabe.
+36.97-39.81 Pues esperaré ese día con ilusión.
+40.98-41.78 Gracias.
+# DC3D_C_3
+0.48-2.54 Lo siento, yo...
+2.54-4.66 No pasa nada.
+5.63-9.24 Qué le vamos a hacer. Me rindo.
+10.33-11.90 Lo siento.
+13.20-16.58 Pero nos veremos de vez en cuando, ¿no?
+17.94-19.48 Es que contigo
+20.36-23.24 puedo ser sincera conmigo misma,
+24.07-26.60 puedo ser yo tal cual.
+26.60-28.60 Claro.
+29.60-31.06 Gracias, cámara.
+# DC3D_D1
+3.29-4.28 Yo estoy bien.
+# DC3D_D2A
+1.52-4.02 Ah, ¿qué pasa?
+4.02-8.36 Ya lo entiendo. Esto es una prueba.
+8.78-14.15 Ah, el Señor a veces impone\Npruebas crueles a los hombres
+14.15-16.29 para medir la profundidad de su fe.
+18.95-19.83 Eso es, seguro que es eso.
+20.39-22.01 Tú también lo crees, ¿verdad, cámara?
+# DC3D_D2B
+0.59-1.56 ¿Será eso?
+3.96-6.26 Eso es, seguro que sí.
+6.26-7.90 Ah, Señor,
+8.94-12.78 me esforzaré para estar a la\Naltura de lo que esperas de mí.
+# DC3D_D2C
+0.52-6.92 Tú no puedes entenderlo, cámara.
+# DC3D_D3
+2.70-6.92 Señor, superaré esta prueba, te lo juro.
+# DC3D_D4
+4.02-4.78 Te lo prometo,
+6.18-6.98 Señor.
+# DC3E_A1
+2.89-5.92 Ojalá pudiera ver mucho más allá en el futuro.
+# DC3E_A2A
+1.48-3.54 Ya te habrás dado cuenta, cámara,
+4.35-5.80 pero también hubo futuros equivocados, ¿no?
+7.55-12.00 Por ejemplo, el de la criatura que\Narrastraba el cadáver del productor.
+13.62-14.66 ¿Sabes por qué?
+# DC3E_A2B
+0.00-1.00 Sí.
+2.49-4.62 Entonces no hace falta que te lo explique.
+# DC3E_A2C
+0.50-2.26 No, ¿por qué?
+2.96-4.64 El futuro es algo contingente.
+4.64-7.80 Mmm, ¿qué quieres decir?
+8.33-11.24 ¿O sea, que no hay un solo futuro?
+12.68-13.76 Pues...
+13.76-20.26 Dicho de forma sencilla:
+21.15-24.85 si hay dos futuros, el del sí y el del no,
+25.24-27.73 y los unes,
+30.17-31.97 sale un dibujo como este.
+31.97-38.39 Pero el futuro que recorremos es solo uno.
+40.87-44.46 Aunque, si siguiéramos otro camino...
+45.93-49.22 Es el principio de los mundos paralelos.
+49.91-51.14 Ciencia ficción.
+51.49-53.30 Sí, ciencia ficción.
+54.40-57.56 Seguramente las imágenes que\Nte enseño en los destellos
+58.19-59.20 son futuros posibles.
+61.90-63.06 O sea, que...
+64.40-65.90 ¿o sea, que...?
+66.77-68.04 Dicho fácil:
+68.61-70.40 puede que el futuro se pueda cambiar.
+70.40-71.84 Ah...
+71.84-75.12 Y dicho más fácil todavía:
+75.51-77.78 puede que podamos impedir los asesinatos.
+78.33-79.50 Ya veo.
+80.29-83.24 Bien. No sé hasta dónde llegaré,\Npero haré todo lo que pueda.
+# DC3E_A3
+0.66-3.78 «Eres libre: elige».
+6.27-9.50 Palabras del filósofo francés Sartre.
+11.21-13.34 Confía en lo que haces.
+14.59-18.26 Solo tú, cámara, puedes cambiar nuestro destino.
+# DC3E_A4
+1.58-4.52 Confío en ti, cámara.
+# DC41_E1
+0.74-2.28 Eh, tú, ¿adónde vas?
+# DC9A1_10
+0.43-2.94 Qué raro.
+3.30-4.56 Me ha parecido oír algo.
+# DC9A1_11
+0.39-2.52 No, yo también lo he oído.
+3.00-3.94 ¿Qué será ese ruido?
+# DC9A1_12
+0.52-2.88 Me suena haberlo oído antes.
+4.12-4.96 Fue...
+4.96-6.88 sí,
+7.72-9.12 después de que desaparecieras, cámara,
+10.21-11.14 ¿no?
+13.10-14.86 Pero ¿qué ruido será?
+16.65-18.46 Sonaba a mecanismo.
+# DC9A1_13
+0.00-4.34 Gracias, Señor.
+5.92-8.90 Por cierto, cámara, ¿no ha pasado nada raro?
+9.44-12.12 Sí, en el garaje me encontré con un hombre.
+12.52-15.34 Ese hombre es el asesino de todo esto, ¿verdad?
+# DC9A1_14
+0.65-2.00 Puede ser.
+2.55-3.86 Seguro que sí.
+4.33-6.06 El Señor me lo ha revelado.
+8.39-10.06 Lo que es en realidad
+10.06-12.06 es un ángel caído:
+12.62-13.65 un demonio.
+14.63-15.53 Ten cuidado.
+16.08-19.05 Esos no reparan en nada con tal de destruir.
+# DC9A1_15
+0.50-2.00 No, ese hombre...
+2.40-6.00 ¡Aunque digas que no, el asesino es ese hombre!
+8.62-10.00 Lo dice el Señor, así que no hay duda.
+# DC9A1_A2
+1.22-2.76 Menos mal que estás aquí, cámara.
+# DC9A1_C2
+1.76-4.26 Ese ruido me tiene mosqueada.
+6.90-8.60 Es como si lo tuviera en la punta de la lengua
+9.77-10.66 y no me saliera.
+12.13-14.05 ¿Qué era? No me acuerdo.
+# DC9A1_D2
+1.56-5.74 Señor, frustra sus planes.
+# DC9A1__1
+1.48-6.68 Verás, de pequeña me perdí de mi padre en la\Ncasa del terror de un parque de atracciones
+7.35-11.04 y pensé que no saldría\Nnunca. Pasé muchísimo miedo.
+11.85-15.79 La casa del terror... Si te pierdes, da miedo.
+16.18-21.65 Esto es como aquella casa del terror de la que no se sale.\NQué va.
+21.65-22.59 Saldremos.
+23.69-24.39 ¿Verdad que sí?
+26.06-28.99 Oye, antes he oído un ruido que venía de abajo.
+# DC9A1__2
+0.74-2.34 Seguramente del sótano.
+2.94-3.64 Puede ser.
+4.15-5.18 Seguro que hay algo.
+# DC9A1__3
+0.28-1.12 Serán imaginaciones tuyas.
+1.73-2.64 Que no.
+2.64-4.28 Seguro que hay algo.
+# DC9A1__4
+0.93-2.36 Estaba preocupada.
+2.36-2.86 ¿Eh?
+4.26-7.56 Ay, tengo los hombros agarrotados.
+7.56-9.58 ¿Y tú, cámara?
+# DC9A1__5
+0.27-2.00 Sí, un poco.
+2.00-4.00 Pues hagamos gimnasia juntos.
+6.33-7.00 ¡Allá vamos!
+7.49-9.64 Un, dos, tres, cuatro.
+10.04-11.49 Venga, hazlo bien.
+11.49-12.57 Ah, sí.
+12.57-14.77 Cinco, seis, siete, ocho.
+15.15-17.33 ¡Y ya está! Buen trabajo.
+# DC9A1__6
+0.00-1.32 No.
+1.32-3.90 Qué duro eres, cámara.
+# DC9A1__7
+3.42-5.08 ¿Haces gimnasia conmigo, cámara?
+# DC9A1__8
+0.50-3.88 Pues hagamos gimnasia juntos.
+5.25-9.75 Un, dos, tres, cuatro. Venga, conmigo.
+10.39-13.73 Cinco, seis, siete, ocho, uno, dos.
+14.63-15.49 ¡Y ya está!
+15.49-16.49 Buen trabajo.
+# DC9A1__9
+1.64-4.60 Antes ha sonado algo abajo,\N¿o serán imaginaciones mías?
+# DC9B_A1
+0.90-7.00 Siento que la fuerza maligna\Nse ha hecho aún más fuerte.
+7.04-9.40 Si la próxima vez
+10.26-11.83 pasa algo...
+11.83-13.23 ¿Qué?
+13.23-16.07 No,
+16.07-17.73 mejor me lo callo.
+# DC9B_A4A
+1.01-7.00 Siento que la fuerza maligna\Nse ha hecho aún más fuerte.
+9.89-12.48 Si la próxima vez pasa algo...
+12.48-13.72 ¿Qué pasaría?
+13.72-15.92 ¿Quieres saberlo?
+# DC9B_A4B
+0.75-5.76 Si la próxima vez pasa algo,
+6.12-9.46 puede que nosotros también corramos peligro.
+10.58-11.46 ¿Nosotros?
+12.50-16.97 ¿Tú y yo, Yukari?\NEso no lo sé.
+17.57-21.21 Puede que uno de los dos, o los dos.
+21.21-25.30 Puede ser. Ahora mismo
+25.30-27.56 estoy unida a ti espiritualmente,
+28.55-30.52 así que ya no sé distinguirlo.
+31.57-32.37 Vaya.
+# DC9B_A4C
+0.47-1.90 No, déjalo.
+# DC9B_A5
+0.67-3.20 Ojalá fuera telepatía.
+3.20-5.32 ¿Eh? ¿Por qué?
+5.32-8.04 Es más práctica que salir del cuerpo.
+8.04-9.04 ¿Tú crees?
+9.05-12.29 Claro. Por ejemplo:
+12.66-17.15 yo estoy aquí y te mando un mensaje por telepatía.
+17.15-19.55 «¡Tengo sed! ¿Me das un zumo?».
+19.55-21.55 «¿Tienes hambre? ¿No está la comida?».
+21.55-24.69 Oye, ¿yo qué soy para ti, Yukari?
+24.69-27.59 ¡Jaja, es broma!
+27.59-29.33 Hay que ver...
+29.33-30.20 Pero, mira,
+31.49-33.08 si me pasara algo,
+33.61-35.76 no podría avisarte,
+36.43-37.23 tal como están las cosas.
+# DC9B_A6
+1.11-5.96 Salir del cuerpo, ¿es práctico o no lo es?
+# DD1A_A1
+0.69-2.80 Oye, ¿se podrá salir afuera desde el sótano?
+2.80-5.34 No he visto nada que parezca una salida.
+5.34-6.34 ¿Eh?
+# S124_0
+21.58-26.65 ¿Tú qué haces aquí?
+27.13-28.45 ¿Y tú qué?
+28.45-30.11 ¿Qué haces aquí?
+30.11-33.21 Yo, ya ves: vengo a resguardarme de la lluvia.
+33.21-37.51 Ah, ¿vosotros sois los de\Nla tele que vinieron ayer?
+37.51-41.29 Sí, pero ¿sabías que estábamos aquí?
+41.29-43.00 Sí, lo sabía.
+43.00-45.38 Entonces, ¿sabes que nos han encerrado?
+45.38-46.56 ¿Encerrado?
+46.56-49.70 ¿A vosotros también os han encerrado?
+49.70-51.90 Yo creía que era solo a mí.
+51.90-55.36 Esa puerta está cerrada con llave por dentro.
+55.36-58.32 Bueno, a mí con tener dónde dormir me basta.
+58.32-60.82 Y mejor que no me encuentren, que me viene bien.
+60.82-64.60 ¿Te estás comiendo eso?
+65.41-67.02 ¿Eh? ¿Quieres? ¿Te doy?
+67.02-70.66 Ya, así que los restos de\Npaloma también eran tuyos.
+70.66-72.60 Jejeje, sí.
+72.60-76.50 Por cierto, ¿sabes cómo salir afuera?
+76.50-80.00 Yo también he buscado por todas partes,
+80.00-83.34 y aquí hay esto todo el rato.
+83.34-85.40 ¿Se puede hacer algo con esto?
+85.40-87.64 Lo he movido de mil maneras,
+87.64-89.52 pero no se mueve ni un pelo.
+89.52-90.68 ¿Tú puedes con esto?
+90.68-93.60 Mmm...
+93.60-96.26 No parece fácil de abrir,
+96.26-101.66 pero con alguna herramienta...
+110.31-111.01 ¿Qué, se abre?
+111.01-115.85 Voy a buscar alguna herramienta que sirva.
+# S131_0
+0.28-2.00 - ¡Oye!\N¿Eh?
+3.00-5.00 Hay una cosa que quiero decirte.
+5.62-8.00 - ¿Qué?\NEl ruido.
+9.22-11.96 Antes se ha oído desde el garaje.
+11.96-17.90 Yo también creo que lo he oído. Y no solo una vez.
+# DD1A_A2
+1.60-5.16 ¿No queda algún cuarto donde\Nno hayas ido o algo sin mirar?
+# DD1A_A3
+1.52-4.54 Cuento contigo, cámara.
+# DD1A_B1
+1.33-3.58 ¿Qué había detrás de la puerta secreta?
+4.20-6.98 Una habitación con una máquina rara.
+7.97-9.06 ¿Qué habitación será?
+9.06-10.64 No lo sé.
+11.67-14.75 Y en esa habitación estaba el cadáver de Kirina.
+15.51-17.15 ¿El cadáver de Kirina?
+17.15-18.23 Sí.
+18.23-20.73 Así que Kirina estaba muerta.
+20.73-21.73 Sí.
+24.59-26.92 ¿Para qué se usaría esa habitación?
+26.92-30.22 No tengo ni idea.
+30.68-34.26 Puede que esta casa tenga\Nalgún secreto que nadie conoce.
+# DD1A_B2
+1.33-5.16 ¿No se harían experimentos en esa habitación?
+5.97-6.48 ¿Experimentos?
+6.48-8.06 Sí.
+9.23-13.45 Por las fechas, sería cuando\Nel GHQ controlaba esta casa.
+14.12-19.25 Si el GHQ experimentaba, sería con\Nsueros de la verdad para espías.
+19.25-21.09 No creo que fuera eso.
+21.09-23.77 Si se tomaron la molestia\Nde hacerlo en un sitio así,
+23.77-26.17 sería un experimento de alto secreto,
+27.21-29.21 para que el secreto no saliera nunca afuera.
+29.21-30.15 Ya.
+31.01-32.15 O bien,
+32.69-34.59 para que algo no saliera afuera.
+35.70-36.97 ¿Qué quieres decir?
+36.97-38.99 Piénsalo:
+39.52-41.65 ¿por qué eligieron precisamente
+41.65-44.51 esta casa, famosa por estar encantada?
+45.73-49.08 Primero: por miedo a los\Nfantasmas, nadie se acerca.
+50.01-52.44 Segundo: como nadie se acerca,
+52.44-55.14 aunque algo se escapara, no habría problema.
+55.14-59.10 ¿Algo? ¿El qué?
+59.10-70.58 No se sabe. Pero si piensas que las persianas que aíslan la\Ncasa se pusieron por seguridad en aquella época, cuadra, ¿no?
+# DD1A_B3
+1.75-3.68 Por la época,
+5.91-7.16 puede que sí.
+# DD1A_C1
+1.81-3.58 ¿Has averiguado algo del ruido raro?
+4.40-8.50 Sobre eso, el hombre que me\Nencontré en el sótano me dijo
+9.59-13.00 que el ruido no se había oído una sola vez.
+13.57-14.50 ¿Que no una sola vez?
+15.50-16.54 ¿Que ya lo había oído antes?
+17.55-18.35 Eso parece.
+# DD1A_C2A
+1.43-2.68 Oye, ¿te puedo preguntar algo?
+# DD1A_C2B
+0.54-1.16 Claro.
+2.10-4.16 ¿El ruido y el temblor eran lo mismo?
+# DD1A_C2C
+0.37-2.36 No, ahora no tengo tiempo.
+# DD1A_C2D
+0.40-1.18 Sí.
+1.86-4.68 Entonces el ruido y el poltergeist
+4.96-6.66 puede que vengan del mismo sitio.
+# DD1A_C2E
+0.64-1.76 No exactamente.
+2.71-3.50 ¿No?
+4.70-7.88 Entonces el ruido y el\Npoltergeist no tienen relación.
+# DD1A_C3
+2.18-4.88 A ver, ¿cuándo oí yo ese ruido?
+# DD1A_D1
+1.07-5.00 Oye, ¿dónde estará ahora ese hombre?
+5.44-9.24 Ah, ese, me lo encontré antes en el sótano.
+10.73-14.13 ¿Ah, sí? ¿Y no te atacó?
+14.62-17.13 No. No parecía hostil.
+17.43-19.13 ¿No dijo nada raro?
+19.67-21.50 Ahora que lo dices, sí.
+21.85-24.24 Que el ruido de antes no fue solo una vez.
+24.65-26.56 Por lo visto, ya lo había oído antes.
+27.58-29.04 ¿El ruido de antes?
+31.05-33.05 ¿Qué pasa?
+33.05-38.05 Más... más...
+# DD1A_D2
+2.19-4.36 El ruido, el ruido...
+6.36-8.78 ¿Qué pasa con el ruido? Llevas un rato con eso.
+8.78-12.26 Es que el ruido de antes me tiene mosqueada.
+13.37-15.15 ¿Mosqueada? ¿Tiene que ver con la Biblia?
+15.78-16.85 Mmm, no es la Biblia.
+16.85-20.55 ¿Qué será? No me acuerdo.
+# DD1A_D3
+0.00-2.50 El ruido...
+2.50-6.58 ¿Qué era el ruido?
+# DD1B_A1A
+1.10-3.80 ¿Qué pasa? ¿Querías hablar conmigo?
+# DD1B_A1B
+0.79-7.00 Sí. En el sótano me encontré con un hombre\Nraro y dice que ha oído un ruido varias veces.
+7.62-8.90 ¿Qué ruido?
+9.34-13.42 El de la puerta que da a la habitación de\Nla máquina rara del sótano al abrirse.
+15.41-20.04 Pero si fueron varias veces,
+20.75-25.21 quien sea que haya pasado por\Nahí no lo hizo solo una vez.
+26.92-28.01 ¿Para qué será?
+# DD1B_A1C
+0.43-3.46 No, perdona por molestarte mientras dormías.
+# DD1B_A2
+0.66-8.44 ¿Qué pasa?\NSí, en el sótano había una máquina así. ¿Qué crees que es?
+10.18-11.07 No lo sé.
+11.98-13.99 Así que hasta tú, Yukari, hay cosas que no sabes.
+14.61-15.77 Pues claro.
+16.75-19.95 ¿No te pensarás que soy una enciclopedia andante?
+20.43-20.93 ¿Te molesta?
+21.92-22.42 No.
+23.31-25.31 No me sienta mal que confíen en mí.
+27.94-28.74 Vuelve cuando quieras.
+# DD1B_A3
+1.00-3.28 Perdona, estoy cansada.
+4.15-7.04 El consultorio de lo oculto de la profesora Yukari
+7.30-9.14 cierra por un tiempo.
+# S132_0
+0.33-6.58 Señor Okuyama...
+# DD8_A1B
+3.45-4.96 En el próximo episodio...
+# S121G_A0
+0.00-3.50 En el próximo episodio...
