@@ -4,7 +4,7 @@ Traducción al español de España de **the FEAR** (ザ・フィアー), la aven
 
 Eres el cámara de un equipo de televisión que va a grabar un programa de terror a una vieja mansión donde, según cuentan, murieron siete personas.
 
-**Versión:** Beta 2 (los 4 DVD) · **Traducción:** Glutenkill
+**Versión:** Beta 2.1 (los 4 DVD) · **Traducción:** Glutenkill
 
 > **Primera traducción al castellano de The FEAR.** Hasta ahora este juego solo se podía jugar en japonés: no tenía subtítulos de ningún tipo, ni siquiera en su idioma original.
 
@@ -20,10 +20,10 @@ Eres el cámara de un equipo de televisión que va a grabar un programa de terro
 
 | Disco | Estado |
 |---|---|
-| DVD 1 (SLPM-65040) | Traducido (beta 2) |
-| DVD 2 (SLPM-65041) | Traducido (beta 2) |
-| DVD 3 (SLPM-65042) | Traducido (beta 2) |
-| DVD 4 (SLPM-65043) | Traducido (beta 2) |
+| DVD 1 (SLPM-65040) | Traducido (beta 2.1) |
+| DVD 2 (SLPM-65041) | Traducido (beta 2.1) |
+| DVD 3 (SLPM-65042) | Traducido (beta 2.1) |
+| DVD 4 (SLPM-65043) | Traducido (beta 2.1) |
 
 El juego original no tiene subtítulos: los personajes hablan en japonés sin ningún texto en pantalla. Esta traducción los añade a los vídeos.
 
@@ -66,10 +66,10 @@ Hay un zip para cada disco:
 
 | Disco | Parche | SHA-256 |
 |---|---|---|
-| DVD 1 | [`The_Fear_ES_beta2_DVD1.zip`](parche/The_Fear_ES_beta2_DVD1.zip) | `5838ab7ae53fab5f3688f13e2769210089953f4f218acabde208366a707ed304` |
-| DVD 2 | [`The_Fear_ES_beta2_DVD2.zip`](parche/The_Fear_ES_beta2_DVD2.zip) | `f30a078b6ec0f9f0467017d47903fe9b5a230315e21b9e624297435d07eb9346` |
-| DVD 3 | [`The_Fear_ES_beta2_DVD3.zip`](parche/The_Fear_ES_beta2_DVD3.zip) | `2229b976e083ce9053c6bd4083786290dad6496fa7b239349a1b48a48de9b44e` |
-| DVD 4 | [`The_Fear_ES_beta2_DVD4.zip`](parche/The_Fear_ES_beta2_DVD4.zip) | `d921fb3c691f8e17d3fc877e384eedeae0a401f5779c2aeb92dc4c60c5cb7cd3` |
+| DVD 1 | [`The_Fear_ES_beta2.1_DVD1.zip`](parche/The_Fear_ES_beta2.1_DVD1.zip) | `33246068a10bafb686cb4fc521bca8cd4d26efb4990b9372af51cfa6afd54075` |
+| DVD 2 | [`The_Fear_ES_beta2.1_DVD2.zip`](parche/The_Fear_ES_beta2.1_DVD2.zip) | `8f4a3723050f51c1d6b9be99368e836e31cf32787c93741df23bec4b04ea0801` |
+| DVD 3 | [`The_Fear_ES_beta2.1_DVD3.zip`](parche/The_Fear_ES_beta2.1_DVD3.zip) | `c23aad1b3d6eb78130f1cf27acb1165e4c7733d16ab763a0784f2751340bb2dd` |
+| DVD 4 | [`The_Fear_ES_beta2.1_DVD4.zip`](parche/The_Fear_ES_beta2.1_DVD4.zip) | `d8a27230d8bd38cddeae8d78a26742a70216795ab1396b23d8246e1ccc657de9` |
 
 1. Descarga el zip de cada disco y descomprímelo en su propia carpeta.
 2. Arrastra la ISO japonesa de ese disco encima de `ARRASTRA_AQUI_LA_ISO.bat`. Si arrastras la de otro disco, el programa avisa y no toca nada.
@@ -80,14 +80,14 @@ La ISO original no se modifica. Si ya aplicaste una beta anterior, repite los pa
 
 ## Límites conocidos
 
-- En las escenas grabadas con la cámara (con el «REC» en pantalla), el contador de tiempo blanco se pone encima de los subtítulos. Se corregirá en una versión futura.
 - Los gritos, llantos y jadeos sin palabras no llevan subtítulo, a propósito.
 - Los diálogos se han transcrito con reconocimiento de voz y traducido con ayuda de IA: puede haber alguna frase mal entendida.
 - Probada en emulador (PCSX2). Falta probarla en una PS2 real.
 
 ## Cambios
 
-- **Beta 2:** los cuatro DVD traducidos; subtítulos sincronizados con la voz; frases que faltaban; pantallas de ayuda, aviso de ficción y nombres de las voces en castellano; crédito en la pantalla de inicio.
+- **Beta 2.1:** en las escenas vistas a través de la cámara, los subtítulos quedan ahora por encima del contador blanco del «REC», que antes los tapaba. Los vídeos con franja negra no cambian y no se vuelven a procesar.
+- **Beta 2:** los cuatro DVD traducidos; arreglados los vídeos que se quedaban en japonés por un «corte fuera de rango»; arreglado el fallo al instalar ffmpeg en carpetas con corchetes en el nombre; subtítulos sincronizados con la voz; frases que faltaban; pantallas de ayuda, aviso de ficción y nombres de las voces en castellano; crédito en la pantalla de inicio.
 - **Beta 1.5:** arreglado el cuelgue al empezar partida (START); vídeos fluidos, como el original; el principio de cada vídeo se conserva intacto.
 - **Beta 1.2:** arreglado el cuelgue al abrir el menú de pausa; menús de pausa, opciones y título en castellano; subtítulos aún más altos; vídeos sin tirones.
 - **Beta 1.1:** subtítulos más altos, porque las frases de una sola línea quedaban pegadas al borde inferior.
