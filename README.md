@@ -4,7 +4,7 @@ Traducción al español de España de **the FEAR** (ザ・フィアー), la aven
 
 Eres el cámara de un equipo de televisión que va a grabar un programa de terror a una vieja mansión donde, según cuentan, murieron siete personas.
 
-**Versión:** Beta 1.2 (DVD 1 de 4) · **Traducción:** Glutenkill
+**Versión:** Beta 1.5 (DVD 1 de 4) · **Traducción:** Glutenkill
 
 | | |
 |---|---|
@@ -49,19 +49,20 @@ Los créditos siguen en inglés, como en el original.
 
 ## Cómo se aplica
 
-1. Descarga [`The_Fear_ES_beta1.2_DVD1.zip`](parche/The_Fear_ES_beta1.2_DVD1.zip) y descomprímelo.
+1. Descarga [`The_Fear_ES_beta1.5_DVD1.zip`](parche/The_Fear_ES_beta1.5_DVD1.zip) y descomprímelo.
 2. Arrastra la ISO japonesa encima de `ARRASTRA_AQUI_LA_ISO.bat`.
 3. Espera a que ponga **LISTO**. Crea los vídeos con subtítulos en tu PC, así que tarda un rato. Si lo cierras, luego sigue por donde iba.
 4. Abre `The Fear Disco 1 CASTELLANO.iso` y empieza una partida nueva. No cargues *savestates* de la versión japonesa.
 
 La ISO original no se modifica. El programa comprueba que sea la correcta antes de tocar nada.
 
-SHA-256 del zip: `69a2ba75e07782e7158903fc1a1e539ad7909a9a265276f28c76d4fa90ffdfc7`
+SHA-256 del zip: `d41b2b845ab8294d440080bcded89525c095918366fc8ab065fda965e071dfb7`
 
 Si ya aplicaste una beta anterior, repite los mismos pasos con la nueva y deja la ISO traducida donde está: el programa la actualiza.
 
 ## Cambios
 
+- **Beta 1.5:** arreglado el cuelgue al empezar partida (START); vídeos fluidos, como el original; el principio de cada vídeo se conserva intacto.
 - **Beta 1.2:** arreglado el cuelgue al abrir el menú de pausa; menús de pausa, opciones y título en castellano; subtítulos aún más altos; vídeos sin tirones.
 - **Beta 1.1:** subtítulos más altos, porque las frases de una sola línea quedaban pegadas al borde inferior.
 - **Beta 1:** primera versión pública.
